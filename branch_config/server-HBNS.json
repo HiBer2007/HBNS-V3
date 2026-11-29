@@ -92,6 +92,7 @@
     "mods/melody_neoforge_1.0.10_MC_1.21.jar": "6b973a4564703c531fc0eae09db08b07a38091e0a743c687b8d2049457e84871",
     "mods/minopp-1.5.0+1.21.1-neoforge.jar": "c7fc4ab90bd50cca6394ee3b8f11fa27c9a4425670859dc60d5a144281f33035",
     "mods/modernfix-neoforge-5.27.27+mc1.21.1.jar": "7010aae2e837122fe8dabd5932358e2ba334fcbc62ca6530cb1cb00402d2c63b",
+    "mods/neovelocity-1.2.6+1.21.1-1.21.5.jar": "9b5816e8fd675266997be41e8c02894d7964c62d2aa747bc9099f3ca9da5bced",
     "mods/net_music_list-4.3.jar": "caed1efa1b49f3489d2beee0a82369f8a1029df5cac9e9655c57fd2d9887c2db",
     "mods/netmusic-1.5.2-neoforge+mc1.21.1.jar": "731fba4b4d47256d5f44f8392b093b53c7d1c650b66111eda75b820f7f89a14b",
     "mods/nmbl-1.0.4-neoforge-mc1.21.1.jar": "33fa8bbad36e5d951b07791a26179ef795651238d868cd732a67d93f52559647",
@@ -560,6 +561,12 @@
     "9ab82d9bdbc8d9a08b80bc2023e1d886f6335b92f937d3afac878c9ea995dc33": {
       "metadata": {
         "url": "https://cdn.modrinth.com/data/u6dRKJwZ/versions/1vC6z8wV/jei-1.21.1-neoforge-19.70.0.469.jar"
+      },
+      "resolver": "direct_url"
+    },
+    "9b5816e8fd675266997be41e8c02894d7964c62d2aa747bc9099f3ca9da5bced": {
+      "metadata": {
+        "url": "https://cdn.modrinth.com/data/RT18TcxA/versions/YGKlK28u/neovelocity-1.2.6%2B1.21.1-1.21.5.jar"
       },
       "resolver": "direct_url"
     },
