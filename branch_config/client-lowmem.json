@@ -155,6 +155,7 @@
     "mods/u_team_core-neoforge-1.21.1-5.6.2.384.jar": "801e8644f13165cb465aa1ac29128aada3890af6195d504faabab5ccf3e83426",
     "mods/universalkeyboard-1.3.5.jar": "a5f01200019f075d9d930e763d626451e1bd11b77e231a82c9b439399a64b3a1",
     "mods/unlimited-spawners-21.1-1.0.0.jar": "8d1974647de8761349c11422cfb801604e2818062c085d425cf6a9b018271148",
+    "mods/voicechat-neoforge-1.21.1-2.6.27.jar": "ca517aa9062b916a446a5424c643176ca845b95add682aca980efe298b2b44df",
     "mods/watermedia-3.0.1.jar": "da9e4ccde074a5846ad0344c9df6ff4026e42b98d056139f0fe428f0d8250b11",
     "mods/watermedia_binaries-3.0.1.jar": "a4dc90cd1a274e8978dba8ab6d8e33ebc5d2746e66f9c300bc943ff06148789f",
     "mods/waystones-neoforge-1.21.1-21.1.47.jar": "1b6afa9fd9ec3e2153001353e6a16e84c8d6c94a17257acc61ff3286c5518353",
@@ -833,6 +834,12 @@
     "c7fc4ab90bd50cca6394ee3b8f11fa27c9a4425670859dc60d5a144281f33035": {
       "metadata": {
         "url": "https://cdn.modrinth.com/data/4QitwNm0/versions/TcPBp8ux/minopp-1.5.0%2B1.21.1-neoforge.jar"
+      },
+      "resolver": "direct_url"
+    },
+    "ca517aa9062b916a446a5424c643176ca845b95add682aca980efe298b2b44df": {
+      "metadata": {
+        "url": "https://cdn.modrinth.com/data/9eGKb6K1/versions/iR08ksVF/voicechat-neoforge-1.21.1-2.6.27.jar"
       },
       "resolver": "direct_url"
     },
