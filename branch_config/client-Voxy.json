@@ -56,6 +56,7 @@
     "mods/chesspvp-1.21.1-neoforge-1.0.3.jar": "f5621ef59ba29deab7eee61e5530a0dfecb51b1b12b6e007f42102cb5b4e7592",
     "mods/chloride-NEOFORGE-mc1.21.1-v1.8.1.jar": "d0b0a80a241078f917afb96e53821d7c70c38faebaca9adee0c86a9a8cb482c1",
     "mods/chunkloaders-1.2.9-neoforge-mc1.21.jar": "6802c2b7ea859711462f64114c9e7ff4352a92c844a9a8f195056c8383a29147",
+    "mods/civillis-neoforge-2.0.1-release+mc1.21.1.jar": "54af17b71061e5b161cd528d1b95874bedd44502668ad0803a28d5afb3cf0957",
     "mods/cloth-config-15.0.140-neoforge.jar": "65e722e0d98431a07c45f8bdd8d529a217cc8c175fde1740248bd5c1b4f3c0d4",
     "mods/collective-1.21.1-8.87.jar": "81503885e59ea463e858271e3d224505519bff475d59a43e73964d645c0577fc",
     "mods/connector-2.0.0-beta.17+1.21.1-full.jar": "ca70b57df3a7a4e8d211fea7ff3ae77e768482af374f26bf953ff5fd755564f0",
@@ -373,6 +374,12 @@
     "5450a64a7036237f449496837e08f3e5b3aa1d7974a10df43944172def75d8ff": {
       "metadata": {
         "url": "https://cdn.modrinth.com/data/Z2mXHnxP/versions/iopJiJQp/YungsBetterNetherFortresses-1.21.1-NeoForge-3.1.5.jar"
+      },
+      "resolver": "direct_url"
+    },
+    "54af17b71061e5b161cd528d1b95874bedd44502668ad0803a28d5afb3cf0957": {
+      "metadata": {
+        "url": "https://cdn.modrinth.com/data/Dx2SPPEi/versions/VSlynytd/civillis-neoforge-2.0.1-release%2Bmc1.21.1.jar"
       },
       "resolver": "direct_url"
     },
