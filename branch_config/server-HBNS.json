@@ -262,9 +262,10 @@
     },
     "07ecdbe0cf38b2ded2ac0bacf020f07a5f961d002a64a8425f7e331dc8978d68": {
       "metadata": {
-        "url": "https://github.com/HiBer2007/hbns-built-mods/releases/download/v0.2-legacy-mods/create_ratatouille-1.21.1-1.3.9-2.jar"
+        "project_id": "XM0ifg8q",
+        "version_id": "Ovv4xLQg"
       },
-      "resolver": "direct_url"
+      "resolver": "modrinth"
     },
     "09bc362172c2cb06437728102ae8198f10cce090321a972178859db74db35f95": {
       "metadata": {
@@ -272,17 +273,12 @@
       },
       "resolver": "direct_url"
     },
-    "0ac04f72567bcd8a62acdda296911cf72ea4f4f39fe69e5b1fec7fc6eeeb5ff2": {
-      "metadata": {
-        "url": "https://github.com/HiBer2007/hbns-built-mods/releases/download/v0.2-legacy-mods/jepp-1.21-1.2.0.jar"
-      },
-      "resolver": "direct_url"
-    },
     "0c439c275b4670a059919ba2f4e56100c04f640cf8c98468f0266aabf0311e7b": {
       "metadata": {
-        "url": "https://github.com/HiBer2007/hbns-built-mods/releases/download/v0.2-legacy-mods/otyacraftenginerenewed-neoforge-3.7.2-1.21.1-beta1.jar"
+        "project_id": "uWLRcWS4",
+        "version_id": "U0rlb8ce"
       },
-      "resolver": "direct_url"
+      "resolver": "modrinth"
     },
     "0c49b5ef447a7f09100e9a210888a7347fbda0aa75322063991f6063b25fe3f9": {
       "metadata": {
@@ -328,15 +324,10 @@
     },
     "1924870cc829e82baab8dd24a08aba231e065b4daf32367d0c26eaf1658646fb": {
       "metadata": {
-        "url": "https://github.com/HiBer2007/hbns-built-mods/releases/download/v0.2-legacy-mods/ProjectRed-1.21.1-4.22.0-transmission.jar"
+        "project_id": "dXmH4rEw",
+        "version_id": "uCCUxgX5"
       },
-      "resolver": "direct_url"
-    },
-    "1a4e597ec886e7f83f99f119c119dbf7bd44d0d31d78d380993f2c1068caa80a": {
-      "metadata": {
-        "url": "https://github.com/HiBer2007/hbns-built-mods/releases/download/v0.2-legacy-mods/jerintegration-6.5.0.jar"
-      },
-      "resolver": "direct_url"
+      "resolver": "modrinth"
     },
     "1aa52c3e992d8ee4d1b9e9bdb0c62bf7ad03845195136d63f312ade6f30809de": {
       "metadata": {
@@ -392,12 +383,6 @@
       },
       "resolver": "direct_url"
     },
-    "28cbd4cfc4c28473a14406111480f13e2b725ff59b2f32d7d12045879e35908d": {
-      "metadata": {
-        "url": "https://github.com/HiBer2007/hbns-built-mods/releases/download/v0.2-legacy-mods/powerful_dummy-21-0.0.9.jar"
-      },
-      "resolver": "direct_url"
-    },
     "2979a8a3f44e5d5df4f9f6315d18c220f3debf736bb8a2c2740acdfb13bd820f": {
       "metadata": {
         "url": "https://cdn.modrinth.com/data/c7m1mi73/versions/2C41Q8WX/packetfixer-3.3.1-1.20.5-1.21.X-merged.jar"
@@ -428,6 +413,13 @@
       },
       "resolver": "direct_url"
     },
+    "35751f884d89452a1ff430f9904b927f6424d43b4eaecaa4a493c5ea2378b903": {
+      "metadata": {
+        "project_id": "dgkLv3Nj",
+        "version_id": "J2DNeh9d"
+      },
+      "resolver": "modrinth"
+    },
     "361bb87bb0cd0881ab5d1f469595c26c49992d4ed965f2631015135d61f515d1": {
       "metadata": {
         "url": "https://cdn.modrinth.com/data/b5GyyYkp/versions/bfg1ghkD/charmofundying-neoforge-9.1.0%2B1.21.1.jar"
@@ -442,9 +434,10 @@
     },
     "370aa88f1779f63a725c2f59a9e96942fa69da78119e5fdaeaa3f87f74fe5dbe": {
       "metadata": {
-        "url": "https://github.com/HiBer2007/hbns-built-mods/releases/download/v0.2-legacy-mods/ProjectRed-1.21.1-4.22.0-illumination.jar"
+        "project_id": "9a4Zqq1k",
+        "version_id": "uADvDgII"
       },
-      "resolver": "direct_url"
+      "resolver": "modrinth"
     },
     "375e0b2f988ab4f5bde182166c0f0b102377adc8f823660c24ade08b0b3cde56": {
       "metadata": {
@@ -460,9 +453,10 @@
     },
     "395ae5d07cb993f54c573d5ce87e13a2c1ae0b96db1b4b56bc395b690c25f07f": {
       "metadata": {
-        "url": "https://github.com/HiBer2007/hbns-built-mods/releases/download/v0.2-legacy-mods/fullbrightnesstoggle-1.21.1-4.4.jar"
+        "project_id": "aEK1KhsC",
+        "version_id": "8S5iOkIh"
       },
-      "resolver": "direct_url"
+      "resolver": "modrinth"
     },
     "39d12efc3a77d4802e245c37bc8c2dd75f41a39eb402618267b8001841c22f12": {
       "metadata": {
@@ -472,9 +466,10 @@
     },
     "3a830d9f9c586fde5688078f739354ff04f19cf8caf4c07eeb1e774b3d66473c": {
       "metadata": {
-        "url": "https://github.com/HiBer2007/hbns-built-mods/releases/download/v0.2-legacy-mods/SeedDelight-NeoForge-1.21-1.0.1%20%281%29.jar"
+        "project_id": "70AHjgqV",
+        "version_id": "uzv8gBFo"
       },
-      "resolver": "direct_url"
+      "resolver": "modrinth"
     },
     "3c856ad8357157749e9ac3f2a3ae9c75113db146af3c510eef5794a17239b758": {
       "metadata": {
@@ -482,11 +477,12 @@
       },
       "resolver": "direct_url"
     },
-    "3d44705187cf938842e06d484a93e0491b82b0689785e6da4f7cabe40bd88aeb": {
+    "3dbd9f65a056751e33679ab0b959b5ebcc3d6800f7654354088c9d52d9bc6a4d": {
       "metadata": {
-        "url": "https://github.com/HiBer2007/hbns-built-mods/releases/download/v0.2-legacy-mods/ftb-library-neoforge-2101.1.31.jar"
+        "project_id": "kWT5Rygj",
+        "version_id": "2T4GYNBd"
       },
-      "resolver": "direct_url"
+      "resolver": "modrinth"
     },
     "3faf163878c812b460895a9b66ec1f6023b765dc2eed99966898fada49f4ac92": {
       "metadata": {
@@ -508,15 +504,17 @@
     },
     "436f81bc8f90e21dcf1a2a43758d9d0e8d4d424a68438a97a7f20cfdea922a2a": {
       "metadata": {
-        "url": "https://github.com/HiBer2007/hbns-built-mods/releases/download/v0.2-legacy-mods/kaleidoscopecookery_automation-1.0.2.jar"
+        "project_id": "7KEJ7Rz9",
+        "version_id": "IqWk9J0n"
       },
-      "resolver": "direct_url"
+      "resolver": "modrinth"
     },
     "45efe41a5ffc4e6860af1e27f4ca62d90bab08ef7b88085fc2eb843219467407": {
       "metadata": {
-        "url": "https://github.com/HiBer2007/hbns-built-mods/releases/download/v0.2-legacy-mods/xaeros-playerposition-neoforge-1.21.1-1.0.0.jar"
+        "project_id": "dNLZ9VjB",
+        "version_id": "RyyM9dm3"
       },
-      "resolver": "direct_url"
+      "resolver": "modrinth"
     },
     "488f33216030c1cb0baa33e59de3d657d08d5795a6c2080c8c8bbbc133fc8757": {
       "metadata": {
@@ -548,17 +546,12 @@
       },
       "resolver": "direct_url"
     },
-    "4bd0682e26b8d4ba78442ce8d969fc7fa3cac2c21fc600de34a54b2ff7814931": {
-      "metadata": {
-        "url": "https://github.com/HiBer2007/hbns-built-mods/releases/download/v0.2-legacy-mods/gpumemleakfix-1.21-1.8.jar"
-      },
-      "resolver": "direct_url"
-    },
     "4c41cebd08c6e4731dc11cde6e00a10eec0d89a7e3ded6a67d9c1c98b8d234e0": {
       "metadata": {
-        "url": "https://github.com/HiBer2007/hbns-built-mods/releases/download/v0.2-legacy-mods/vanilladelight-1.21.1-1.0.5.jar"
+        "project_id": "q5SZGtGt",
+        "version_id": "nzE6uHnF"
       },
-      "resolver": "direct_url"
+      "resolver": "modrinth"
     },
     "4d8bbb335523e10fd2d11eeaac3a0356c8c542f61620d5853b2ddfbe39c4276a": {
       "metadata": {
@@ -568,9 +561,10 @@
     },
     "4db27de0aca605045ba3a1229b6f7e21ac2bcbb26c70a892f305978f6ba65800": {
       "metadata": {
-        "url": "https://cdn.modrinth.com/data/e0M1UDsY/versions/MOZ0Ulou/collective-1.21.1-8.88.jar"
+        "project_id": "e0M1UDsY",
+        "version_id": "MOZ0Ulou"
       },
-      "resolver": "direct_url"
+      "resolver": "modrinth"
     },
     "4db856d255094f4fd54eef5df54a73f79a37efa33272d74f44a193f06f9f5189": {
       "metadata": {
@@ -686,21 +680,9 @@
       },
       "resolver": "direct_url"
     },
-    "5e48ec669012de193b0b08f2c502eed7eeac9ff840efb24d48b66e6f594dfc7b": {
-      "metadata": {
-        "url": "https://github.com/HiBer2007/hbns-built-mods/releases/download/v0.2-legacy-mods/randomly_tp-1.21.1-neoforge-1.1.jar"
-      },
-      "resolver": "direct_url"
-    },
     "5f3c8d752c2e0464eca8c9527d8ffe498129fd37a2fe86a266b64c98371763b1": {
       "metadata": {
         "url": "https://cdn.modrinth.com/data/HXF82T3G/versions/BtZKRp69/BiomesOPlenty-neoforge-1.21.1-21.1.0.14.jar"
-      },
-      "resolver": "direct_url"
-    },
-    "5fe58519f8b854227d855f5f9efdc26067ba6c92d9db59f4f02f4898747afbc1": {
-      "metadata": {
-        "url": "https://github.com/HiBer2007/hbns-built-mods/releases/download/v0.2-legacy-mods/forgeautofish-7.1.0-neoforge1.21.jar"
       },
       "resolver": "direct_url"
     },
@@ -724,9 +706,10 @@
     },
     "6408cbd414df381001576eaf847e9fc8dbf9f3e8e1062f2379e6219fa821b1c3": {
       "metadata": {
-        "url": "https://github.com/HiBer2007/hbns-built-mods/releases/download/v0.2-legacy-mods/epic-terrain_compatible-1.0.3.jar"
+        "project_id": "sc69VpnK",
+        "version_id": "6WRQyW1o"
       },
-      "resolver": "direct_url"
+      "resolver": "modrinth"
     },
     "647e8a81afbe414dba1df4ba15fd06c5d32d4cb544e68828405e8e074c2e16db": {
       "metadata": {
@@ -748,9 +731,10 @@
     },
     "67f862ccbd94c9ef94777bd66ed5f05e166f4b9dd3ec1b6ac4cba25754c36cfd": {
       "metadata": {
-        "url": "https://github.com/HiBer2007/hbns-built-mods/releases/download/v0.2-legacy-mods/neoforge-3.23.1-1.21.1-beta2.jar"
+        "project_id": "1XSEiZPP",
+        "version_id": "WlhkEbM0"
       },
-      "resolver": "direct_url"
+      "resolver": "modrinth"
     },
     "6802c2b7ea859711462f64114c9e7ff4352a92c844a9a8f195056c8383a29147": {
       "metadata": {
@@ -782,12 +766,6 @@
       },
       "resolver": "direct_url"
     },
-    "6d45d9cde3484f082cf6d2fd4cf66015906b77ce47b172f52578973e584a2d43": {
-      "metadata": {
-        "url": "https://github.com/HiBer2007/hbns-built-mods/releases/download/v0.2-legacy-mods/morevillagers-neoforge-1.21.1-6.0.0.jar"
-      },
-      "resolver": "direct_url"
-    },
     "6e97bf8c2a66df484e8c100a1fc1b615b8beac70ec44f4c3bc07bb672dcd54c6": {
       "metadata": {
         "url": "https://cdn.modrinth.com/data/ftdbN0KK/versions/RNyYl9M3/badpackets-neo-0.8.2.jar"
@@ -797,12 +775,6 @@
     "7010aae2e837122fe8dabd5932358e2ba334fcbc62ca6530cb1cb00402d2c63b": {
       "metadata": {
         "url": "https://cdn.modrinth.com/data/nmDcB62a/versions/ZDZENbHH/modernfix-neoforge-5.27.27%2Bmc1.21.1.jar"
-      },
-      "resolver": "direct_url"
-    },
-    "7311748ea1e2239e2a289d8aa64e73c6f48ac598219791f8719336dd49a7bbb6": {
-      "metadata": {
-        "url": "https://github.com/HiBer2007/hbns-built-mods/releases/download/v0.2-legacy-mods/advanced-xray-neoforge-21.0.0.jar"
       },
       "resolver": "direct_url"
     },
@@ -838,9 +810,10 @@
     },
     "79cdc9dfc91ec4672361f521c3191647aa007b5245a02cc1091d3f8af81c1034": {
       "metadata": {
-        "url": "https://github.com/HiBer2007/hbns-built-mods/releases/download/v0.2-legacy-mods/Re-Avaritia-neoforge-1.21.1-1.3.9.9-release.jar"
+        "project_id": "QeB3NRC5",
+        "version_id": "VXmzsQD6"
       },
-      "resolver": "direct_url"
+      "resolver": "modrinth"
     },
     "7b24ce1007c57aefd9e444c4470c5064feaf4e16e7198ae5049e98f103fb5049": {
       "metadata": {
@@ -886,19 +859,14 @@
     },
     "82d0d2bf31b9da96e7656e9ba0dd344e5b19a91099e173d607122ba058cac7d1": {
       "metadata": {
-        "url": "https://github.com/HiBer2007/hbns-built-mods/releases/download/v0.2-legacy-mods/ProjectRed-1.21.1-4.22.0-core.jar"
+        "project_id": "zIlxygxr",
+        "version_id": "va48Klx8"
       },
-      "resolver": "direct_url"
+      "resolver": "modrinth"
     },
     "888b1e6d1ada21982a75abfb4afb040c9bc2cc68777ec5fcd1199b978e3d4f8d": {
       "metadata": {
         "url": "https://cdn.modrinth.com/data/t5FRdP87/versions/AvedwcIe/YungsBetterWitchHuts-1.21.1-NeoForge-4.1.1.jar"
-      },
-      "resolver": "direct_url"
-    },
-    "896ad549cf148ec6df5b28133737c944146081469cd8c156180d92939bb57c65": {
-      "metadata": {
-        "url": "https://github.com/HiBer2007/hbns-built-mods/releases/download/v0.2-legacy-mods/qr-1.21.1-neoforge-1.5.2-release.jar"
       },
       "resolver": "direct_url"
     },
@@ -922,9 +890,10 @@
     },
     "8ff438d62e1fce61542945faae45975d823e04bd6e73a07a121ea05ce2f03de7": {
       "metadata": {
-        "url": "https://github.com/HiBer2007/hbns-built-mods/releases/download/v0.2-legacy-mods/FarmersDelight-1.21.1-1.3.2.jar"
+        "project_id": "R2OftAxM",
+        "version_id": "GbNuOZ4S"
       },
-      "resolver": "direct_url"
+      "resolver": "modrinth"
     },
     "930c33439533bec73109f6a4aec921f6c9ab327f095a1056e31f49c8c0803f92": {
       "metadata": {
@@ -1054,9 +1023,10 @@
     },
     "ab08b7e4cef635d095d244bae3dffa844b73748efa68450637120f332fc63f9f": {
       "metadata": {
-        "url": "https://github.com/HiBer2007/hbns-built-mods/releases/download/v0.2-legacy-mods/smithingtemplateviewer-1.0.4.jar"
+        "project_id": "oJsYTCP3",
+        "version_id": "qVMQM4xq"
       },
-      "resolver": "direct_url"
+      "resolver": "modrinth"
     },
     "ad3d796132984a8d06184d7c9543d6f8b87df4dac33a5dd9b8f124e95afe6801": {
       "metadata": {
@@ -1070,17 +1040,12 @@
       },
       "resolver": "direct_url"
     },
-    "af5c4117f22f66d69a529c5700745442b4c96267ae0fe8dfd43c5c6bb13aca14": {
-      "metadata": {
-        "url": "https://github.com/HiBer2007/hbns-built-mods/releases/download/v0.2-legacy-mods/acceleratedrendering-1.0.8-1.21.1-alpha.jar"
-      },
-      "resolver": "direct_url"
-    },
     "af6fe89a432e32347141b2b860a7b528de3dfabc8882d126005e050838f4a04a": {
       "metadata": {
-        "url": "https://github.com/HiBer2007/hbns-built-mods/releases/download/v0.2-legacy-mods/luncheon-meat-s-delight-1.0.6-neoforge-1.21.1.jar"
+        "project_id": "VOh1tIxx",
+        "version_id": "JaD9P0xq"
       },
-      "resolver": "direct_url"
+      "resolver": "modrinth"
     },
     "b320b47f1791f56df9e1a05138f0e312e6e54541945ff15f2f1fd398cd1d4d9d": {
       "metadata": {
@@ -1108,9 +1073,10 @@
     },
     "b95ad536b91a264c484937909e5d3dab4bab9b268fc72f1e51611d0a80506da5": {
       "metadata": {
-        "url": "https://github.com/HiBer2007/hbns-built-mods/releases/download/v0.2-legacy-mods/CBMultipart-1.21.1-3.5.0.155.jar"
+        "project_id": "LmvnWWSV",
+        "version_id": "mhteXGK9"
       },
-      "resolver": "direct_url"
+      "resolver": "modrinth"
     },
     "b972bf4f95bfc48103a0f8e2112d565703cff2bd9cdb0f016caf159febb6986c": {
       "metadata": {
@@ -1150,9 +1116,10 @@
     },
     "c07323833beb1357ea23c300bbaed24d49b5e679f3463e938305c7b3e318210c": {
       "metadata": {
-        "url": "https://github.com/HiBer2007/hbns-built-mods/releases/download/v0.2-legacy-mods/trailandtales_delight-0.4.jar"
+        "project_id": "Koee7vhY",
+        "version_id": "oJe8mlNE"
       },
-      "resolver": "direct_url"
+      "resolver": "modrinth"
     },
     "c7fc4ab90bd50cca6394ee3b8f11fa27c9a4425670859dc60d5a144281f33035": {
       "metadata": {
@@ -1162,9 +1129,10 @@
     },
     "c825d6acd41a983217f410c6d51c6557e3afc35131f6da0aa6dcd07e67cfa52c": {
       "metadata": {
-        "url": "https://github.com/HiBer2007/hbns-built-mods/releases/download/v0.2-legacy-mods/skinlayers3d-neoforge-1.11.1-mc1.21.1.jar"
+        "project_id": "zV5r3pPn",
+        "version_id": "lWa5oHuK"
       },
-      "resolver": "direct_url"
+      "resolver": "modrinth"
     },
     "c82ec62c179489f02cb8636a9e1b147141b8d3eb418841332e76025af737a47b": {
       "metadata": {
@@ -1210,9 +1178,10 @@
     },
     "cd8fb52ad36faec30cd32b42d152d60099a6187c9a224e6feb0bc9ff477d8cce": {
       "metadata": {
-        "url": "https://github.com/HiBer2007/hbns-built-mods/releases/download/v0.2-legacy-mods/xaeroregions-1.0.4.jar"
+        "project_id": "1PguXp5G",
+        "version_id": "t0RS4sP8"
       },
-      "resolver": "direct_url"
+      "resolver": "modrinth"
     },
     "cdcf8fe0e08c75261048d43c6ed4898972d23e096dd04a2524c136f06416ab02": {
       "metadata": {
@@ -1238,12 +1207,6 @@
       },
       "resolver": "direct_url"
     },
-    "d09616af192a0df096a4f0c082fb6495994210237811ba23cb022b849931c970": {
-      "metadata": {
-        "url": "https://github.com/HiBer2007/hbns-built-mods/releases/download/v0.2-legacy-mods/ftb-ultimine-neoforge-2101.1.14.jar"
-      },
-      "resolver": "direct_url"
-    },
     "d17c5de1c434e18d41f8257086d24682368e7984d3b83d6c1b9b7c90eda03f51": {
       "metadata": {
         "url": "https://cdn.modrinth.com/data/AsUUCoXX/versions/FP8ZwEus/festive_delight-2.0.0-neoforge-1.21.1.jar"
@@ -1256,12 +1219,6 @@
       },
       "resolver": "direct_url"
     },
-    "d27298b67d74d6c95bdf1869bd60f49cfb93f33e6f14a0393be144584649c7db": {
-      "metadata": {
-        "url": "https://github.com/HiBer2007/hbns-built-mods/releases/download/v0.2-legacy-mods/cupboard-1.21-3.5.jar"
-      },
-      "resolver": "direct_url"
-    },
     "d2ba7b839a2268e4e223457e813d11aa2476c3bf708a7bba691d8fc851778a4b": {
       "metadata": {
         "url": "https://cdn.modrinth.com/data/LN9BxssP/versions/qKL9jM75/supermartijn642configlib-1.1.8-neoforge-mc1.21.jar"
@@ -1270,9 +1227,10 @@
     },
     "d32e68e20733859cb2fa2ca5ed3141a240a96c1aacd6259ae44afea00eb16929": {
       "metadata": {
-        "url": "https://github.com/HiBer2007/hbns-built-mods/releases/download/v0.2-legacy-mods/alloyed-3.0.9%2B1.21.1-neoforge.jar"
+        "project_id": "KUInlTFo",
+        "version_id": "mhmFlajn"
       },
-      "resolver": "direct_url"
+      "resolver": "modrinth"
     },
     "d3398221b2262abfe2d394b588122e5b3fd2e4d8c4bf66a5fd357352fcf51b2e": {
       "metadata": {
@@ -1306,9 +1264,10 @@
     },
     "d86adf384390c40b144a296ef4fc11b72fd81e2780b264bd9ceb7b5ab9147399": {
       "metadata": {
-        "url": "https://github.com/HiBer2007/hbns-built-mods/releases/download/v0.2-legacy-mods/elytraslot-neoforge-9.0.2%2B1.21.1.jar"
+        "project_id": "mSQF1NpT",
+        "version_id": "RX6A02W1"
       },
-      "resolver": "direct_url"
+      "resolver": "modrinth"
     },
     "d87ea28262715ebff45b8a82d493e6b468e7a4521bc021df5d88302196d030a8": {
       "metadata": {
@@ -1330,15 +1289,17 @@
     },
     "e1114b4b437744c921a0b2bd38e705a4f18b24448a5ec2c1b470c2f42c1930f5": {
       "metadata": {
-        "url": "https://github.com/HiBer2007/hbns-built-mods/releases/download/v0.2-legacy-mods/fallingtrees-1.9.jar"
+        "project_id": "wc7bjBVi",
+        "version_id": "yljdTSy2"
       },
-      "resolver": "direct_url"
+      "resolver": "modrinth"
     },
     "e1b77ed9921739ce0d890eb3fae2e60fe000719764323c0a34961c9fbe5f4b1f": {
       "metadata": {
-        "url": "https://github.com/HiBer2007/hbns-built-mods/releases/download/v0.2-legacy-mods/ProjectRed-1.21.1-4.22.0-integration.jar"
+        "project_id": "3JruZJb0",
+        "version_id": "usZlPKH4"
       },
-      "resolver": "direct_url"
+      "resolver": "modrinth"
     },
     "e3537faea7b76a13abd2e7b84b80381ad70f24a145bb09f820d69f66daeb75b0": {
       "metadata": {
@@ -1348,9 +1309,10 @@
     },
     "e52f9e094be460619e410e583b5d86b58e6a49d8a4bbd1b30f995013d93e0a2d": {
       "metadata": {
-        "url": "https://github.com/HiBer2007/hbns-built-mods/releases/download/v0.2-legacy-mods/constructionwand-kots-1.21.1-2.16.3.jar"
+        "project_id": "76H3XX6b",
+        "version_id": "2aKgZvr6"
       },
-      "resolver": "direct_url"
+      "resolver": "modrinth"
     },
     "e56f4e93fe48e97cd37c0e63c82622b8fe75c1f272ac033ec2f3e3cbb8ba391d": {
       "metadata": {
@@ -1438,9 +1400,10 @@
     },
     "fb847a37224b0b4f3272854b031eeb567f79f66892407c494d1e93f38a4cf4aa": {
       "metadata": {
-        "url": "https://github.com/HiBer2007/hbns-built-mods/releases/download/v0.2-legacy-mods/junkyard_utils-1.0.1-neoforge-1.21.1-comp.jar"
+        "project_id": "y6imdEG7",
+        "version_id": "qEKe8HA9"
       },
-      "resolver": "direct_url"
+      "resolver": "modrinth"
     },
     "fcfe3efb65f98d6ff5c9bbc3b4db69ef7971797d2c656d5e607238d48ba07239": {
       "metadata": {
