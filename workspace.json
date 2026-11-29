@@ -92,6 +92,7 @@
       "config": "skip",
       "crash-reports": "skip",
       "defaultconfigs": "skip",
+      "global_packs": "mirror",
       "kubejs/config": "skip",
       "logs": "skip",
       "mods": "mirror",
