@@ -162,7 +162,6 @@
     "mods/kaleidoscope_nether-1.1.4-neoforge+mc1.21.1.jar": "3faf163878c812b460895a9b66ec1f6023b765dc2eed99966898fada49f4ac92",
     "mods/kaleidoscope_twilight-1.2.0-neoforge+mc1.21.1.jar": "4db856d255094f4fd54eef5df54a73f79a37efa33272d74f44a193f06f9f5189",
     "mods/kaleidoscope_world_liquor-1.2.0-neoforge+1.21.1.jar": "131546be4d6a936759533e98ed057f8d6db2e7a5d70b2d3246f2cebe6981f0ca",
-    "mods/kaleidoscopecookery-1.6.0-neoforge+mc1.21.1.jar": "e93784a3f17e546ebfa7c449572933bf67c6b694c01cb26b83ad120c40452b33",
     "mods/kaleidoscopecookery-1.7.0-neoforge+mc1.21.1.jar": "49f61b54e38298d90bccd22d23af4ae2a43a5c260c97f2c90941845f11bd0aff",
     "mods/kaleidoscopecookery_automation-1.0.2.jar": "436f81bc8f90e21dcf1a2a43758d9d0e8d4d424a68438a97a7f20cfdea922a2a",
     "mods/kaleidoscopedoll-1.4.2-neoforge+mc1.21.1.jar": "f802743a879892b7d62210e43a1f25f46e7f4f94852ff1b531d8affb23da2951",
@@ -1618,12 +1617,6 @@
     "e9334d429ff9da4ede5b9a8d2cad0f8472c3821ba20c8ec5e6a8827a52278711": {
       "metadata": {
         "url": "https://cdn.modrinth.com/data/J8yr3TFW/versions/Dzmtc4cF/1.21.1-maid_useful_task-1.4.2.jar"
-      },
-      "resolver": "direct_url"
-    },
-    "e93784a3f17e546ebfa7c449572933bf67c6b694c01cb26b83ad120c40452b33": {
-      "metadata": {
-        "url": "https://cdn.modrinth.com/data/v17FatAc/versions/g8w0b2ly/kaleidoscopecookery-1.6.0-neoforge%2Bmc1.21.1.jar"
       },
       "resolver": "direct_url"
     },
