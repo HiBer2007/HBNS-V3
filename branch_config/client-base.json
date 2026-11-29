@@ -19,6 +19,7 @@
     "mods/EggDelight-v1.2-1.21.1.jar": "ec116c6c6d779af199080db97fcd481ddbf0fe7c5e6312b689611b345798e465",
     "mods/FarmersDelight-1.21.1-1.3.2.jar": "8ff438d62e1fce61542945faae45975d823e04bd6e73a07a121ea05ce2f03de7",
     "mods/ForgeConfigAPIPort-v21.1.6-1.21.1-NeoForge.jar": "1fffe12e3e8343ef52d306ee29f7d6f6724d47a185a375c4a3c75aab3894c68d",
+    "mods/ForgedPaginatedAdvancements-0.0.2+1.21.1.jar": "9f1ed754d136f911a4a04b679343a7b267ee09a050834cab7d07be3478248c69",
     "mods/GlitchCore-neoforge-1.21.1-2.1.0.2.jar": "59d2a3fb3d6877e43018fd6a2b199d526074a864276a5f49091409a1cdc62fae",
     "mods/Glodium-1.21-2.2-neoforge.jar": "369e99753df0bdc90a38a8c52df4abb37baf6b18c6ca130af4c7bc75fb160a85",
     "mods/I18nUpdateMod-3.8.0-all.jar": "340116c57f1aee1d8f69e8c120ae996c3057026b12e44ca960b1c2ee984a02ee",
@@ -73,6 +74,7 @@
     "mods/audiosynth-2.0.0.jar": "07c429ee710533db0e0e9339e77c2245c57dd1d23efb06f0aa0ef183cf466b5d",
     "mods/badpackets-neo-0.8.2.jar": "6e97bf8c2a66df484e8c100a1fc1b615b8beac70ec44f4c3bc07bb672dcd54c6",
     "mods/balm-neoforge-1.21.1-21.0.67.jar": "eaae887582a67a02f55a970ec2d7353f1886a99924ed6144aa4d898266606c34",
+    "mods/better_carryon_maid-1.21.1-1.0.2.jar": "e1c9afa4e863a352e2147b36986b590de7578f36017053069fb922227b7b0a23",
     "mods/betterarcheology-neoforge-1.21.1-1.3.9.jar": "b972bf4f95bfc48103a0f8e2112d565703cff2bd9cdb0f016caf159febb6986c",
     "mods/betterstats-3.13.9+neoforge-1.21.1-rev.1.jar": "d4158a95212bec2b41204677f8846721142df8ab5e63787ff1c3a72236106e0e",
     "mods/biomespy-neoforge-1.21.1-1.3.3.jar": "2207ccff37f0631ebfaf692cf5aed9304835298c34df31c39b8558fd8c568acb",
@@ -87,6 +89,7 @@
     "mods/chunkloaders-1.2.9-neoforge-mc1.21.jar": "6802c2b7ea859711462f64114c9e7ff4352a92c844a9a8f195056c8383a29147",
     "mods/cloth-config-15.0.140-neoforge.jar": "65e722e0d98431a07c45f8bdd8d529a217cc8c175fde1740248bd5c1b4f3c0d4",
     "mods/collective-1.21.1-8.87.jar": "81503885e59ea463e858271e3d224505519bff475d59a43e73964d645c0577fc",
+    "mods/collective-1.21.1-8.88.jar": "4db27de0aca605045ba3a1229b6f7e21ac2bcbb26c70a892f305978f6ba65800",
     "mods/colorwheel-neoforge-1.3.2+mc1.21.1.jar": "6f881290ff7f71e36bba189d87c31fb104c668f01aac19ac0d003fac3cc1cd5f",
     "mods/colorwheel_patcher-neoforge-1.0.5+mc1.21.1.jar": "2285a5154739d2e9889d979e3bdf54104b56d7966dac8d43367305e5aaedcce8",
     "mods/connector-2.0.0-beta.17+1.21.1-full.jar": "ca70b57df3a7a4e8d211fea7ff3ae77e768482af374f26bf953ff5fd755564f0",
@@ -178,7 +181,9 @@
     "mods/lootr-neoforge-1.21.1-1.11.38.127.jar": "5c74de4709d1c13b25880fdd241a89d5d9f331346d20edc76f80ccd4d99dc66c",
     "mods/lucis-1.21.1-1.0.0.jar": "bbaf499da81edb9ae4c7fb661a9f370feac6130feca332ccaf98c470698eaf47",
     "mods/luncheon-meat-s-delight-1.0.6-neoforge-1.21.1.jar": "af6fe89a432e32347141b2b860a7b528de3dfabc8882d126005e050838f4a04a",
+    "mods/maid_chunk_loader-neoforge-1.21.1-1.0.3.jar": "da4b1c283ebffe7e7bf179aedcb18bc00af4a42d098e0ada30f8e649050e2c2f",
     "mods/maid_restaurant-0.2.9.jar": "cc80278a000b3c7abb91ac923bfebacc60afc7cc7e605d0a63e6eb75373c98a0",
+    "mods/maidbeacon-1.0.1-bugfix.jar": "3dbd9f65a056751e33679ab0b959b5ebcc3d6800f7654354088c9d52d9bc6a4d",
     "mods/maidsoulkitchen-1.21.1-beta-v0.1.4.jar": "311718144f170cc359f7d8b07fae67813eecd24c2fd1253621e10261bcbd672c",
     "mods/melody_neoforge_1.0.10_MC_1.21.jar": "6b973a4564703c531fc0eae09db08b07a38091e0a743c687b8d2049457e84871",
     "mods/minersdelight-1.21.1-1.4.5.jar": "616881ef219807f24962a461afa1fe10eab7989099779b4650bbceca48213344",
@@ -221,6 +226,7 @@
     "mods/sodium-extra-neoforge-0.9.6-beta.2+mc1.21.1.jar": "916314686fd79cfe5af3937e0ac1c54df5e7fe1088695aef45919c4f26bd7699",
     "mods/sodium-neoforge-0.8.13+mc1.21.1.jar": "575d187b15328d7bddd8a9b1bee64333c22c14735f5780ec49eac0cd5503c08d",
     "mods/sodiumdynamiclights-neoforge-1.0.10-1.21.1.jar": "d78002d50865db928fbf2c17c716ffcbbd6d33bff88aa1f0f3a04152a2665e25",
+    "mods/solmaiddream-1.0.1.jar": "35751f884d89452a1ff430f9904b927f6424d43b4eaecaa4a493c5ea2378b903",
     "mods/sophisticatedbackpacks-1.21.1-3.26.21.2249.jar": "8abc4b23b1feec31d11b98807ccb2961d46060f30b858f22dfeb1cb28009136d",
     "mods/sophisticatedcore-1.21.1-1.5.38.2484.jar": "5e37619dd10627ec1cef38136c2dfb82e7611745494ddb70f47171e9b35910f9",
     "mods/sophisticatedstorage-1.21.1-1.6.19.2234.jar": "763b0bcdf835368edb5aaa38a70709d1f8a40082bfb3ad6b2d9cbf1044fa8817",
@@ -681,6 +687,12 @@
     "4d8bbb335523e10fd2d11eeaac3a0356c8c542f61620d5853b2ddfbe39c4276a": {
       "metadata": {
         "url": "https://cdn.modrinth.com/data/hB899VmG/versions/tjX0GpFW/exposure-neoforge-1.21.1-1.9.21.jar"
+      },
+      "resolver": "direct_url"
+    },
+    "4db27de0aca605045ba3a1229b6f7e21ac2bcbb26c70a892f305978f6ba65800": {
+      "metadata": {
+        "url": "https://cdn.modrinth.com/data/e0M1UDsY/versions/MOZ0Ulou/collective-1.21.1-8.88.jar"
       },
       "resolver": "direct_url"
     },
@@ -1161,6 +1173,12 @@
     "9e309924374f0ea818cb99faabd47c52bed1640f3948106c88b42635a32fd127": {
       "metadata": {
         "url": "https://cdn.modrinth.com/data/aH1sOU2k/versions/jxjUAAAq/kubejsable-1.1.0.jar"
+      },
+      "resolver": "direct_url"
+    },
+    "9f1ed754d136f911a4a04b679343a7b267ee09a050834cab7d07be3478248c69": {
+      "metadata": {
+        "url": "https://cdn.modrinth.com/data/CV3BPuYF/versions/aAD33IiT/ForgedPaginatedAdvancements-0.0.2%2B1.21.1.jar"
       },
       "resolver": "direct_url"
     },
