@@ -157,7 +157,6 @@
     "mods/just_sink-neoforge-1.2.7-1.21.1.jar": "09bc362172c2cb06437728102ae8198f10cce090321a972178859db74db35f95",
     "mods/justenoughbreeding-neoforge-1.21.1-3.3.1.jar": "6541ebcbaeb6cd6638ce01e509c38122e744e1d849bfdbd94e4097b54cd555d3",
     "mods/justplayerheads-1.21.1-4.5.jar": "49db71ad7e37ed7699c13ae8e82a2735857f0e75b0921ab87817f6c3eda6d222",
-    "mods/kaleidoscope_bloodwine-1.1.0.jar": "930c33439533bec73109f6a4aec921f6c9ab327f095a1056e31f49c8c0803f92",
     "mods/kaleidoscope_chinesefood-1.2.0-neoforge+1.21.1.jar": "4ea1bb9332738611a5829f5a4fe1a91a4134c7a77114775912cdabfb4ac697de",
     "mods/kaleidoscope_compat-2.9.7-neoforge+mc1.21.1-Patch.2.jar": "9876abc5bba1eaa06ea0c4ef140d1eb3b5a8fe9fa17150392a63e0449bc9eb34",
     "mods/kaleidoscope_contraption-1.0.4.jar": "015f0549001d8a34c9d04ba6ab0aa2e1bf9c60d34a4c440cd7932dba36cecaa4",
@@ -165,7 +164,6 @@
     "mods/kaleidoscope_end-1.1.3-neoforge+mc1.21.1.jar": "c82ec62c179489f02cb8636a9e1b147141b8d3eb418841332e76025af737a47b",
     "mods/kaleidoscope_grilling-1.1.1-neoforge1.21.1.jar": "cf31071e4ba790bcd5c1d3f6005439bc512acba084e70b8ab6a767e8c8f99dd6",
     "mods/kaleidoscope_nether-1.1.4-neoforge+mc1.21.1.jar": "3faf163878c812b460895a9b66ec1f6023b765dc2eed99966898fada49f4ac92",
-    "mods/kaleidoscope_twilight-1.2.0-neoforge+mc1.21.1.jar": "4db856d255094f4fd54eef5df54a73f79a37efa33272d74f44a193f06f9f5189",
     "mods/kaleidoscope_world_liquor-1.2.0-neoforge+1.21.1.jar": "131546be4d6a936759533e98ed057f8d6db2e7a5d70b2d3246f2cebe6981f0ca",
     "mods/kaleidoscopecookery-1.7.0-neoforge+mc1.21.1.jar": "49f61b54e38298d90bccd22d23af4ae2a43a5c260c97f2c90941845f11bd0aff",
     "mods/kaleidoscopecookery_automation-1.0.2.jar": "436f81bc8f90e21dcf1a2a43758d9d0e8d4d424a68438a97a7f20cfdea922a2a",
@@ -692,12 +690,6 @@
       },
       "resolver": "modrinth"
     },
-    "4db856d255094f4fd54eef5df54a73f79a37efa33272d74f44a193f06f9f5189": {
-      "metadata": {
-        "url": "https://cdn.modrinth.com/data/uSH79VEy/versions/unZmFXfY/kaleidoscope_twilight-1.2.0-neoforge%2Bmc1.21.1.jar"
-      },
-      "resolver": "direct_url"
-    },
     "4ea1bb9332738611a5829f5a4fe1a91a4134c7a77114775912cdabfb4ac697de": {
       "metadata": {
         "url": "https://cdn.modrinth.com/data/cuIIkdlx/versions/AD4E1rZ6/kaleidoscope_chinesefood-1.2.0-neoforge%2B1.21.1.jar"
@@ -1096,12 +1088,6 @@
     "916314686fd79cfe5af3937e0ac1c54df5e7fe1088695aef45919c4f26bd7699": {
       "metadata": {
         "url": "https://cdn.modrinth.com/data/PtjYWJkn/versions/ET3GQTqe/sodium-extra-neoforge-0.9.6-beta.2%2Bmc1.21.1.jar"
-      },
-      "resolver": "direct_url"
-    },
-    "930c33439533bec73109f6a4aec921f6c9ab327f095a1056e31f49c8c0803f92": {
-      "metadata": {
-        "url": "https://cdn.modrinth.com/data/CrMZMaFM/versions/uKmexHeV/kaleidoscope_bloodwine-1.1.0.jar"
       },
       "resolver": "direct_url"
     },
