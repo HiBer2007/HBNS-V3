@@ -179,6 +179,7 @@
     "mods/sable-photomancy-1.0.1.jar": "1d0805f537f27ce3160488331755497417514a3dfb30d5ca3fdca1b000e7e920",
     "mods/sable-weighted_addons-1.0.21.jar": "5c3207779c0b753efac0a3a51fceddd512c333a94bd631c55b6227ed799354e7",
     "mods/sablephysicscompat-1.3.0.jar": "d5dbff984a89f63ac76ad9b9bedafbced87b0092f6d8ae90e30142e8427642c6",
+    "mods/sentrymechanicalarm-neoforge-1.21.1-1.4.0-alpha.47.jar": "c8e1912edbb6268a4ed7e391182b561bfcd63b4ff283618e0b9a928356b23116",
     "mods/shulkerboxslot-neoforge-6.0.0+1.21.1.jar": "980fb5a7a726698eafdb24ec06809c209ab497982941dcb00d358ed8d6f1baf9",
     "mods/skinlayers3d-neoforge-1.11.1-mc1.21.1.jar": "c825d6acd41a983217f410c6d51c6557e3afc35131f6da0aa6dcd07e67cfa52c",
     "mods/slavic_delight-0.3.2.jar": "bc91971263027ee679dbdf87a91e8701b0a72e418a5154468bf9293284c14717",
@@ -1124,6 +1125,12 @@
     "c82ec62c179489f02cb8636a9e1b147141b8d3eb418841332e76025af737a47b": {
       "metadata": {
         "url": "https://cdn.modrinth.com/data/8GKUHBM6/versions/4QWLHfJ9/kaleidoscope_end-1.1.3-neoforge%2Bmc1.21.1.jar"
+      },
+      "resolver": "direct_url"
+    },
+    "c8e1912edbb6268a4ed7e391182b561bfcd63b4ff283618e0b9a928356b23116": {
+      "metadata": {
+        "url": "https://github.com/HiBer2007/Create-SentryMechanicalArm1.21.1/releases/download/v1.4.0-alpha.47-hbns/sentrymechanicalarm-neoforge-1.21.1-1.4.0-alpha.47.jar"
       },
       "resolver": "direct_url"
     },
