@@ -87,7 +87,9 @@
   "pointer_files": {},
   "sync_policies": {
     "default_folder_policy": "incremental_add",
-    "files": {},
+    "files": {
+      "mods/HiBerNET-SSO-PMHandler-NeoForge-Client-0.2.0.jar": "mirror"
+    },
     "folders": {
       "config": "skip",
       "crash-reports": "skip",
