@@ -67,6 +67,7 @@
     "mods/better_carryon_maid-1.21.1-1.0.2.jar": "e1c9afa4e863a352e2147b36986b590de7578f36017053069fb922227b7b0a23",
     "mods/betterarcheology-neoforge-1.21.1-1.3.9.jar": "b972bf4f95bfc48103a0f8e2112d565703cff2bd9cdb0f016caf159febb6986c",
     "mods/biomespy-neoforge-1.21.1-1.3.3.jar": "2207ccff37f0631ebfaf692cf5aed9304835298c34df31c39b8558fd8c568acb",
+    "mods/blueprint-1.21.1-8.2.0.jar": "698b2e901e371202a583c1057fa50bb7b2415a359263b37dc8e62d3b73ea8a74",
     "mods/c2me-neoforge-mc1.21.1-0.4.0-alpha.0.124.jar": "a04533b015e8e4d411d571c081c3ff7b28fb42ab6dea0046a3cde3e54166befd",
     "mods/cable_facades-1.21.1-NeoForge-2.1.4.jar": "50c839b7c615af02bf7af62aceea2e31683b19819bcf0f239853b384834bd40e",
     "mods/caelus-neoforge-7.0.1+1.21.1.jar": "432a645557f29de159d9edde2fd109f8e3b32ff30895b4fede04ee5f1a1a682f",
@@ -83,12 +84,14 @@
     "mods/corn_delight-1.2.10-1.21.1.jar": "825a87e6d6b8b9daa0660a0bba0d0c2d803f8cc20013fb80c4934a1e2213c700",
     "mods/cratedelight-26.07.01-1.21-neoforge.jar": "a530f387b2fc973dc730e07b516fd6d01cd9917979525ee507c62bea06d433b2",
     "mods/create-1.21.1-6.0.10.jar": "ef87fe5709f1ba1f5b8bb20a2925b5afb4669e178fd6d8bf10c167759eefe37a",
+    "mods/create-aeronautics-bundled-1.21.1-1.3.3.jar": "f430c52eedc1a20f7458c9f5b07cc212fe90869bd302c69c6dedf7b75a2a5c9f",
     "mods/create_ratatouille-1.21.1-1.3.9-2.jar": "07ecdbe0cf38b2ded2ac0bacf020f07a5f961d002a64a8425f7e331dc8978d68",
     "mods/cuisinedelight-1.2.10.jar": "ce7e0972858e0e062cb4fedb270fe6f7410082ebb0af3ac5a8e8cc5a2dd82cd4",
     "mods/cupboard-1.21-3.5.jar": "d27298b67d74d6c95bdf1869bd60f49cfb93f33e6f14a0393be144584649c7db",
     "mods/curios-neoforge-9.5.1+1.21.1.jar": "a45df2125c26219974aba7507ffc9afe7b83acc941a386af3faacb1cc0056fde",
     "mods/custom_map_location-neoforge-1.21.1.jar": "5193b094075ea206816e575a4b6771739ef373d5ba9b98568eb42de67379ff35",
     "mods/delightfulcreators-1.2.1.jar": "a639782d829bac212567b0bb07bbcc3f2d98f2a3d1e37d87111bcfccf1765aa8",
+    "mods/dragonlib-3.1.0-beta.2+mc1.21.1-neoforge.jar": "1c9d71f1938cb2c0e38240d3aeaf2ec6539b1d908a02b93d6f041d93a877d0f0",
     "mods/elytraslot-neoforge-9.0.2+1.21.1.jar": "d86adf384390c40b144a296ef4fc11b72fd81e2780b264bd9ceb7b5ab9147399",
     "mods/emi-1.1.24+1.21.1+neoforge.jar": "b68691f94f0727fc517cac2ab55bd6658d1179cc8cc715fe610b60c37469bc4c",
     "mods/emi_loot-0.7.10+1.21+neoforge.jar": "b52118e67406575fa1a7470687e85d512e3257084b9d7dd92fd5139426fb7574",
@@ -110,6 +113,7 @@
     "mods/ftb-ultimine-neoforge-2101.1.14.jar": "d09616af192a0df096a4f0c082fb6495994210237811ba23cb022b849931c970",
     "mods/fullbrightnesstoggle-1.21.1-4.4.jar": "395ae5d07cb993f54c573d5ce87e13a2c1ae0b96db1b4b56bc395b690c25f07f",
     "mods/fzzy_config-0.7.7+fix1+1.21+neoforge.jar": "414782aba00502349da192c1affcd4cbaf653119ec26605453f1b0690b3f8cc5",
+    "mods/geckolib-neoforge-1.21.1-4.9.5.jar": "a2d5340c5977a5fbfc74df12f6b43f9ed8f13960310b38863b87836775e3a6ca",
     "mods/globalpacks-neoforge-1.21.1-21.0.6.jar": "598781933726c596ac95a4dc960861af0746d5713a12fb8a05d4b8cef45ec48d",
     "mods/gpumemleakfix-1.21-1.8.jar": "4bd0682e26b8d4ba78442ce8d969fc7fa3cac2c21fc600de34a54b2ff7814931",
     "mods/hearthandharvest-1.21.1-1.4.3.jar": "1215da4cd0d75e547e70f82c51a7fd5db026cc1fbe7bd318346921a36b918c31",
@@ -154,6 +158,7 @@
     "mods/minopp-1.5.0+1.21.1-neoforge.jar": "c7fc4ab90bd50cca6394ee3b8f11fa27c9a4425670859dc60d5a144281f33035",
     "mods/modernfix-neoforge-5.27.27+mc1.21.1.jar": "7010aae2e837122fe8dabd5932358e2ba334fcbc62ca6530cb1cb00402d2c63b",
     "mods/morevillagers-neoforge-1.21.1-6.0.0.jar": "6d45d9cde3484f082cf6d2fd4cf66015906b77ce47b172f52578973e584a2d43",
+    "mods/mysterious_mountain_lib-1.3.16-1.21.1.jar": "6010a3ba353a3f88343630bc053250105df49b331dfcdd254810fbb46ef7f8a4",
     "mods/neoforge-3.23.1-1.21.1-beta2.jar": "67f862ccbd94c9ef94777bd66ed5f05e166f4b9dd3ec1b6ac4cba25754c36cfd",
     "mods/net_music_list-4.3.jar": "caed1efa1b49f3489d2beee0a82369f8a1029df5cac9e9655c57fd2d9887c2db",
     "mods/netmusic-1.5.2-neoforge+mc1.21.1.jar": "731fba4b4d47256d5f44f8392b093b53c7d1c650b66111eda75b820f7f89a14b",
@@ -340,6 +345,13 @@
         "url": "https://cdn.modrinth.com/data/LOpKHB2A/versions/sE6fMBGR/waystones-neoforge-1.21.1-21.1.47.jar"
       },
       "resolver": "direct_url"
+    },
+    "1c9d71f1938cb2c0e38240d3aeaf2ec6539b1d908a02b93d6f041d93a877d0f0": {
+      "metadata": {
+        "project_id": "sbIsGaOV",
+        "version_id": "GLpFIQD9"
+      },
+      "resolver": "modrinth"
     },
     "1d0805f537f27ce3160488331755497417514a3dfb30d5ca3fdca1b000e7e920": {
       "metadata": {
@@ -680,6 +692,13 @@
       },
       "resolver": "direct_url"
     },
+    "6010a3ba353a3f88343630bc053250105df49b331dfcdd254810fbb46ef7f8a4": {
+      "metadata": {
+        "project_id": "ntMyNH8c",
+        "version_id": "UZbuAxuL"
+      },
+      "resolver": "modrinth"
+    },
     "616881ef219807f24962a461afa1fe10eab7989099779b4650bbceca48213344": {
       "metadata": {
         "url": "https://cdn.modrinth.com/data/qMxbM4BQ/versions/YUHbwbgQ/minersdelight-1.21.1-1.4.5.jar"
@@ -741,6 +760,13 @@
         "url": "https://cdn.modrinth.com/data/ayPU0OHc/versions/cn0D1llp/structure_layout_optimizer-neoforge-1.0.13.jar"
       },
       "resolver": "direct_url"
+    },
+    "698b2e901e371202a583c1057fa50bb7b2415a359263b37dc8e62d3b73ea8a74": {
+      "metadata": {
+        "project_id": "VsM5EDoI",
+        "version_id": "FHOjk8Ez"
+      },
+      "resolver": "modrinth"
     },
     "6a42b6f01bd96b496e5fcc07d4541bad1a699d9ec8ad58ad40d5dcfe23a7d4c7": {
       "metadata": {
@@ -942,6 +968,13 @@
         "url": "https://cdn.modrinth.com/data/BrGJp2pm/versions/ieQugxV9/kaleidoscope_dim_wine-1.5.14-mc1.21.1-neoforge.jar"
       },
       "resolver": "direct_url"
+    },
+    "a2d5340c5977a5fbfc74df12f6b43f9ed8f13960310b38863b87836775e3a6ca": {
+      "metadata": {
+        "project_id": "8BmcQJ2H",
+        "version_id": "fTQxFFMT"
+      },
+      "resolver": "modrinth"
     },
     "a39485de154de47422671b763677814bfe09227214775c78a0052e5b22b30e61": {
       "metadata": {
@@ -1350,6 +1383,13 @@
         "url": "https://cdn.modrinth.com/data/VYRu7qmG/versions/f8lSH3bs/observable-5.4.4.jar"
       },
       "resolver": "direct_url"
+    },
+    "f430c52eedc1a20f7458c9f5b07cc212fe90869bd302c69c6dedf7b75a2a5c9f": {
+      "metadata": {
+        "project_id": "oWaK0Q19",
+        "version_id": "demX2roU"
+      },
+      "resolver": "modrinth"
     },
     "f5621ef59ba29deab7eee61e5530a0dfecb51b1b12b6e007f42102cb5b4e7592": {
       "metadata": {

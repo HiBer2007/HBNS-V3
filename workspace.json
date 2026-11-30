@@ -108,9 +108,9 @@
       }
     },
     "folders": {
-      "config": "skip",
+      "config": "incremental_add",
       "crash-reports": "skip",
-      "defaultconfigs": "skip",
+      "defaultconfigs": "incremental_add",
       "global_packs": "mirror",
       "kubejs/config": "skip",
       "logs": "skip",
