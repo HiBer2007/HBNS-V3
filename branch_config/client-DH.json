@@ -33,11 +33,9 @@
     "mods/JustEnoughResources-NeoForge-1.21.1-1.6.0.66.jar": "5f7073a3412817bad8bd035318d7d192e8d1d33d96d4ae18f00ecacad02f1f35",
     "mods/Kaleidoscope Texture Expansion-2.8.0-1.21.1.jar": "b0577571b7b61940b01e9048e1753c5071a296bf9770378db75a49c9f71d18d6",
     "mods/LibX-1.21.1-6.0.15.jar": "6c59bac8fc46f5a7c3cede7f4371ef28c25ef08ac1c32b7f97d64e0bb18e19ac",
-    "mods/Loot Beams Refork-neoforge-1.21.1-3.4.7.jar": "0f832a34001796432455332bb6a369c6cd03e9729b7c0862362f0cb4ba2edbb7",
     "mods/MaidUseHandCrank_1.6.2-neoforge_21.1.219-1.21.1.jar": "7b24ce1007c57aefd9e444c4470c5064feaf4e16e7198ae5049e98f103fb5049",
     "mods/MyNethersDelight-1.21.1-1.10.4.1.jar": "4ad1462d5826e66569574cd0353dc8f7d10e54ac2a86fcb6350895861d0964e8",
     "mods/New Visual Keybing-neoforge-1.21.1-0.9.4.jar": "f0e9c9bc6efad044e88bbb91a066124eaf0888b1abe35a9c0b4371208318e098",
-    "mods/Nirvana Lib-neoforge-1.21.1-2.2.0.jar": "077df852c512f4a3ba9562d6745dd28835f8827bafef2b6f80c56d7f27549701",
     "mods/PlayerRevive_NEOFORGE_v2.1.2_mc1.21.1.jar": "bb0f482c43156e9fbdea8e6309c707c62f301d673e5e5e5b268315d0b9272276",
     "mods/ProjectRed-1.21.1-4.22.0-core.jar": "82d0d2bf31b9da96e7656e9ba0dd344e5b19a91099e173d607122ba058cac7d1",
     "mods/ProjectRed-1.21.1-4.22.0-illumination.jar": "370aa88f1779f63a725c2f59a9e96942fa69da78119e5fdaeaa3f87f74fe5dbe",
@@ -51,7 +49,6 @@
     "mods/TerraBlender-neoforge-1.21.1-4.1.0.8.jar": "0c49b5ef447a7f09100e9a210888a7347fbda0aa75322063991f6063b25fe3f9",
     "mods/Terralith_1.21.1_v2.6.2_Neoforge.jar": "d38bd304897731b42f6c013cdc07e082e74411e80c74aabcee385251beb3b546",
     "mods/TravelersTitles-1.21.1-NeoForge-5.1.3.jar": "f7d6811b58a432e4d7f0e80bfcc48210f7a8da251d1c3e528a73c26d0f2a56ed",
-    "mods/VS-Sable-HoseConnectors-0.2.2-1.21.1.jar": "3c856ad8357157749e9ac3f2a3ae9c75113db146af3c510eef5794a17239b758",
     "mods/XaeroPlus-2.37.2+neoforge-1.21.1-WM1.47.0-MM26.6.0.jar": "f70518e0e752a43bbfdb1d290ff606735880c7483a01fd35f2fe6f4239cb60b9",
     "mods/YungsApi-1.21.1-NeoForge-5.1.9.jar": "375e0b2f988ab4f5bde182166c0f0b102377adc8f823660c24ade08b0b3cde56",
     "mods/YungsBetterDesertTemples-1.21.1-NeoForge-4.1.5.jar": "2c3191ad447092cc7873a06e92f16bd3e2ff9dc31e93268b8893d06dd89e1fd6",
@@ -165,7 +162,6 @@
     "mods/kaleidoscope_compat-2.9.7-neoforge+mc1.21.1-Patch.2.jar": "9876abc5bba1eaa06ea0c4ef140d1eb3b5a8fe9fa17150392a63e0449bc9eb34",
     "mods/kaleidoscope_contraption-1.0.4.jar": "015f0549001d8a34c9d04ba6ab0aa2e1bf9c60d34a4c440cd7932dba36cecaa4",
     "mods/kaleidoscope_dim_wine-1.5.14-mc1.21.1-neoforge.jar": "a2907f5e779b4936f35d7061cf3e77f651613508e85dd6ffd44b687d5375e4d4",
-    "mods/kaleidoscope_end-1.1.3-neoforge+mc1.21.1.jar": "c82ec62c179489f02cb8636a9e1b147141b8d3eb418841332e76025af737a47b",
     "mods/kaleidoscope_grilling-1.1.1-neoforge1.21.1.jar": "cf31071e4ba790bcd5c1d3f6005439bc512acba084e70b8ab6a767e8c8f99dd6",
     "mods/kaleidoscope_nether-1.1.4-neoforge+mc1.21.1.jar": "3faf163878c812b460895a9b66ec1f6023b765dc2eed99966898fada49f4ac92",
     "mods/kaleidoscope_world_liquor-1.2.0-neoforge+1.21.1.jar": "131546be4d6a936759533e98ed057f8d6db2e7a5d70b2d3246f2cebe6981f0ca",
@@ -300,12 +296,6 @@
       },
       "resolver": "direct_url"
     },
-    "077df852c512f4a3ba9562d6745dd28835f8827bafef2b6f80c56d7f27549701": {
-      "metadata": {
-        "url": "https://cdn.modrinth.com/data/6gKEW2ql/versions/T4VXxkNe/Nirvana%20Lib-neoforge-1.21.1-2.2.0.jar"
-      },
-      "resolver": "direct_url"
-    },
     "07c429ee710533db0e0e9339e77c2245c57dd1d23efb06f0aa0ef183cf466b5d": {
       "metadata": {
         "url": "https://cdn.modrinth.com/data/YmiOIpxu/versions/LV6XqhLS/audiosynth-2.0.0.jar"
@@ -359,12 +349,6 @@
     "0cf04d42006721f1a1e3342831fec5dbf2f7b6b97225b6d7cc76ffbe0f1e5f43": {
       "metadata": {
         "url": "https://cdn.modrinth.com/data/ts3qjo5t/versions/Awq3tnNj/abnormals_delight-1.21.1-6.0.3.jar"
-      },
-      "resolver": "direct_url"
-    },
-    "0f832a34001796432455332bb6a369c6cd03e9729b7c0862362f0cb4ba2edbb7": {
-      "metadata": {
-        "url": "https://cdn.modrinth.com/data/rp7ooqvq/versions/lsOrQAr5/Loot%20Beams%20Refork-neoforge-1.21.1-3.4.7.jar"
       },
       "resolver": "direct_url"
     },
@@ -611,12 +595,6 @@
     "3ba0bf7b487660920d12cc0ff6cb5de1763f024a080fe0cd7d64e1c8e0f7f190": {
       "metadata": {
         "url": "https://cdn.modrinth.com/data/4I1XuqiY/versions/197m3VoU/entity_model_features-3.3.12-1.21-neoforge.jar"
-      },
-      "resolver": "direct_url"
-    },
-    "3c856ad8357157749e9ac3f2a3ae9c75113db146af3c510eef5794a17239b758": {
-      "metadata": {
-        "url": "https://cdn.modrinth.com/data/YaZEkFmd/versions/2UHpqeLs/VS-Sable-HoseConnectors-0.2.2-1.21.1.jar"
       },
       "resolver": "direct_url"
     },
@@ -1376,12 +1354,6 @@
         "version_id": "lWa5oHuK"
       },
       "resolver": "modrinth"
-    },
-    "c82ec62c179489f02cb8636a9e1b147141b8d3eb418841332e76025af737a47b": {
-      "metadata": {
-        "url": "https://cdn.modrinth.com/data/8GKUHBM6/versions/4QWLHfJ9/kaleidoscope_end-1.1.3-neoforge%2Bmc1.21.1.jar"
-      },
-      "resolver": "direct_url"
     },
     "c8769a38b3cc1da2a7b2f5827d1a53a24cd1ef6d0784b1eb545569f5882a2ffb": {
       "metadata": {

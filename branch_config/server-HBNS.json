@@ -40,7 +40,6 @@
     "mods/SeedDelight-NeoForge-1.21-1.0.1 (1).jar": "3a830d9f9c586fde5688078f739354ff04f19cf8caf4c07eeb1e774b3d66473c",
     "mods/TerraBlender-neoforge-1.21.1-4.1.0.8.jar": "0c49b5ef447a7f09100e9a210888a7347fbda0aa75322063991f6063b25fe3f9",
     "mods/Terralith_1.21.1_v2.6.2_Neoforge.jar": "d38bd304897731b42f6c013cdc07e082e74411e80c74aabcee385251beb3b546",
-    "mods/VS-Sable-HoseConnectors-0.2.2-1.21.1.jar": "3c856ad8357157749e9ac3f2a3ae9c75113db146af3c510eef5794a17239b758",
     "mods/Voxy World Gen V2-neoforge-1.21.1-2.4.2.jar": "a2c3851d1fcbdd2e116d15c79d916b508b8ae0f117bda05a5de90446f1b63265",
     "mods/YungsApi-1.21.1-NeoForge-5.1.9.jar": "375e0b2f988ab4f5bde182166c0f0b102377adc8f823660c24ade08b0b3cde56",
     "mods/YungsBetterDesertTemples-1.21.1-NeoForge-4.1.5.jar": "2c3191ad447092cc7873a06e92f16bd3e2ff9dc31e93268b8893d06dd89e1fd6",
@@ -130,7 +129,6 @@
     "mods/kaleidoscope_compat-2.9.7-neoforge+mc1.21.1-Patch.2.jar": "9876abc5bba1eaa06ea0c4ef140d1eb3b5a8fe9fa17150392a63e0449bc9eb34",
     "mods/kaleidoscope_contraption-1.0.4.jar": "015f0549001d8a34c9d04ba6ab0aa2e1bf9c60d34a4c440cd7932dba36cecaa4",
     "mods/kaleidoscope_dim_wine-1.5.14-mc1.21.1-neoforge.jar": "a2907f5e779b4936f35d7061cf3e77f651613508e85dd6ffd44b687d5375e4d4",
-    "mods/kaleidoscope_end-1.1.3-neoforge+mc1.21.1.jar": "c82ec62c179489f02cb8636a9e1b147141b8d3eb418841332e76025af737a47b",
     "mods/kaleidoscope_grilling-1.1.1-neoforge1.21.1.jar": "cf31071e4ba790bcd5c1d3f6005439bc512acba084e70b8ab6a767e8c8f99dd6",
     "mods/kaleidoscope_nether-1.1.4-neoforge+mc1.21.1.jar": "3faf163878c812b460895a9b66ec1f6023b765dc2eed99966898fada49f4ac92",
     "mods/kaleidoscope_world_liquor-1.2.0-neoforge+1.21.1.jar": "131546be4d6a936759533e98ed057f8d6db2e7a5d70b2d3246f2cebe6981f0ca",
@@ -490,12 +488,6 @@
         "version_id": "uzv8gBFo"
       },
       "resolver": "modrinth"
-    },
-    "3c856ad8357157749e9ac3f2a3ae9c75113db146af3c510eef5794a17239b758": {
-      "metadata": {
-        "url": "https://cdn.modrinth.com/data/YaZEkFmd/versions/2UHpqeLs/VS-Sable-HoseConnectors-0.2.2-1.21.1.jar"
-      },
-      "resolver": "direct_url"
     },
     "3dbd9f65a056751e33679ab0b959b5ebcc3d6800f7654354088c9d52d9bc6a4d": {
       "metadata": {
@@ -1156,12 +1148,6 @@
         "version_id": "lWa5oHuK"
       },
       "resolver": "modrinth"
-    },
-    "c82ec62c179489f02cb8636a9e1b147141b8d3eb418841332e76025af737a47b": {
-      "metadata": {
-        "url": "https://cdn.modrinth.com/data/8GKUHBM6/versions/4QWLHfJ9/kaleidoscope_end-1.1.3-neoforge%2Bmc1.21.1.jar"
-      },
-      "resolver": "direct_url"
     },
     "c8e1912edbb6268a4ed7e391182b561bfcd63b4ff283618e0b9a928356b23116": {
       "metadata": {
