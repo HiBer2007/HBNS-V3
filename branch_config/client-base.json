@@ -236,8 +236,8 @@
     "mods/supermartijn642corelib-1.1.26a-neoforge-mc1.21.jar": "f7e032e74ab404062e2fa2fe224ba97e29b8f618ffbbdcf4cecb01076b3a41b6",
     "mods/svcgroupplayernames-1.21.1-1.1.1.jar": "5b67a5b72dfd33ff6565f49f2c3aab21825d56a3b139d101d95672b4da5e042d",
     "mods/svcshare-1.21.1-2.0.0.jar": "ae0935bf6e1887e0b281f08e6351ee27602dbe0203c7c6df92b2965adb178bcf",
-    "mods/tacz-neoforge-1.21.1-1.1.8-hotfix-r7.jar": "fa3a09f15265a4065a566960a8deab315f6c601a5f9a542840b362d455dd5470",
-    "mods/tacz-pack-upgrader-2.1.3.jar": "58d326d6c4924f4a1e8e16341b0973c9d361276adb4f2ca522d87c0b0a0f5473",
+    "mods/tacz-block-holes-1.21.1-1.0.0.jar": "33ca3923342664b48985a24b0c54abf364cde8acb43bf198f280e417295742f1",
+    "mods/tacz-neoforge-1.21.1-1.2.0-hotfix.jar": "f07dc9cab8c3baa27bbbb740e38c30512cae38972d5d4792a3c0d21bc82ad601",
     "mods/tacz_aero_compat-1.8.0.jar": "eeaf541cea48a983939e80ccf0953262abcd1e71c839d1914184f768b0901f17",
     "mods/tcdcommons-3.12.8+neoforge-1.21.1-rev.1.jar": "971d2e66a6f0f54e06c91c14831284776066c42408032256feb7b86a570cdc9d",
     "mods/tectonic-3.0.28-neoforge-21.1.jar": "cf188c70e7dd94f6e3a81cef9fe99f1151f13217809f7576aaedb0c3e6547ae1",
@@ -512,6 +512,12 @@
       },
       "resolver": "direct_url"
     },
+    "33ca3923342664b48985a24b0c54abf364cde8acb43bf198f280e417295742f1": {
+      "metadata": {
+        "url": "https://github.com/b121918/BLOCK-HOLES/releases/download/v1.0.0/tacz-block-holes-1.21.1-1.0.0.jar"
+      },
+      "resolver": "direct_url"
+    },
     "33fa8bbad36e5d951b07791a26179ef795651238d868cd732a67d93f52559647": {
       "metadata": {
         "url": "https://cdn.modrinth.com/data/UxzhxiVl/versions/ZlH1lTYi/nmbl-1.0.4-neoforge-mc1.21.1.jar"
@@ -740,12 +746,6 @@
     "588bc09f0f43e04ef0c18d8e884197ffd4a0e605470f455cf0b5f1508cb994ba": {
       "metadata": {
         "url": "https://cdn.modrinth.com/data/bpRHnWUb/versions/bxgGyUjY/extra-mod-integrations-all-neoforge-1.0.3%2B1.21.1.jar"
-      },
-      "resolver": "direct_url"
-    },
-    "58d326d6c4924f4a1e8e16341b0973c9d361276adb4f2ca522d87c0b0a0f5473": {
-      "metadata": {
-        "url": "https://cdn.modrinth.com/data/fx5N8Hgd/versions/KBxw9pI3/tacz-pack-upgrader-2.1.3.jar"
       },
       "resolver": "direct_url"
     },
@@ -1630,6 +1630,13 @@
       },
       "resolver": "direct_url"
     },
+    "f07dc9cab8c3baa27bbbb740e38c30512cae38972d5d4792a3c0d21bc82ad601": {
+      "metadata": {
+        "project_id": "SzzJttH8",
+        "version_id": "tJiZL0He"
+      },
+      "resolver": "modrinth"
+    },
     "f0e9c9bc6efad044e88bbb91a066124eaf0888b1abe35a9c0b4371208318e098": {
       "metadata": {
         "url": "https://cdn.modrinth.com/data/jUO7wMKn/versions/JxOiB9WV/New%20Visual%20Keybing-neoforge-1.21.1-0.9.4.jar"
@@ -1693,12 +1700,6 @@
     "f802743a879892b7d62210e43a1f25f46e7f4f94852ff1b531d8affb23da2951": {
       "metadata": {
         "url": "https://cdn.modrinth.com/data/vQLjjxNs/versions/iRKxsLXR/kaleidoscopedoll-1.4.2-neoforge%2Bmc1.21.1.jar"
-      },
-      "resolver": "direct_url"
-    },
-    "fa3a09f15265a4065a566960a8deab315f6c601a5f9a542840b362d455dd5470": {
-      "metadata": {
-        "url": "https://cdn.modrinth.com/data/OypNE65K/versions/62q6mB5Q/tacz-neoforge-1.21.1-1.1.8-hotfix-r7.jar"
       },
       "resolver": "direct_url"
     },
