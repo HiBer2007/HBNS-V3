@@ -88,7 +88,24 @@
   "sync_policies": {
     "default_folder_policy": "incremental_add",
     "files": {
-      "mods/HiBerNET-SSO-PMHandler-NeoForge-Client-0.2.0.jar": "mirror"
+      "config/fml.toml": {
+        "mode": "partial",
+        "tracked_keys": [
+          "earlyWindowControl",
+          "earlyWindowProvider",
+          "earlyWindowWidth",
+          "earlyWindowHeight",
+          "earlyWindowMaximized",
+          "earlyWindowFBScale",
+          "earlyWindowSkipGLVersions"
+        ]
+      },
+      "global_packs/required_resources/HBNS_loading_ui_zh_cn.zip": {
+        "mode": "mirror"
+      },
+      "mods/HiBerNET-SSO-PMHandler-NeoForge-Client-0.2.0.jar": {
+        "mode": "mirror"
+      }
     },
     "folders": {
       "config": "skip",
