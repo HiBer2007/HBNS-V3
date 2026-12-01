@@ -5,6 +5,14 @@
     "path": ""
   },
   "file_manifest": {
+    "global_packs/required_data/CCA_Liquit_burn_FIX.zip": "ec2e369129fc49c968a6a7b9672d3e1cc22f2b067793277212fbd4a45fb5d009",
+    "global_packs/required_data/CCA_Liquit_burn_capable_for_TFMG.zip": "b59610b6cd20d43b4070d2a8bfbc4e491180aec7b4e9eacf21aa8bf6017a8ffb",
+    "global_packs/required_data/createoreexcavation-1.20-1.7-hotfix3.zip": "75cbcbf3ffab74bfe60c14a53eefef645c9f702b7e556f3e2c98324115824199",
+    "global_packs/required_data/fix_enchanted_book_warning.zip": "e07dd6d64e287a91b689dd2f5d181038cbbc37f5ff4f610cc816982b3b9d4c4e",
+    "global_packs/required_data/fix_pantographsandwires_unsave_nbt.zip": "ec96dfefd71787b004dc1179e2c311c6f692147172e51035dce57067c02babcb",
+    "global_packs/required_data/gunpower_recipe.zip": "ec52c3863203aee49ce58b2a17dcae4148f0e7de058e20f4fd86c70a8ff661db",
+    "global_packs/required_data/hov-1-6.zip": "c39572dd60115402f8928ddfa685c6ed33eb2e41406dcc79f96cdc8395903bb9",
+    "global_packs/required_data/ore_to_dye.zip": "97229c0e220d0c6d4c70cd11c71c78a8f55ac143cc71cea9aef6288283a361f8",
     "mods/1.21.1-maid_storage_manager-1.15.6.jar": "15241ca71f6620f8b4b21189b1c092d470968afca55003a02fba6cf798f9f837",
     "mods/1.21.1-maid_useful_task-1.4.2.jar": "e9334d429ff9da4ede5b9a8d2cad0f8472c3821ba20c8ec5e6a8827a52278711",
     "mods/AdvancedBackups-neoforge-1.21-3.7.1.jar": "50a3699f05952035bbbd2b5f3e9e11fcc43bfc9d5fee8c104b4ed7b32ef496be",

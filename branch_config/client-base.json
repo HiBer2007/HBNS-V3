@@ -6,6 +6,9 @@
   },
   "file_manifest": {
     "config/fml.toml": "f112b6315859477b5fc60c679254963e4086f10c4e8dfd22f4451afce5568ac2",
+    "global_packs/required_resources/AE2-1.20.1-Guide-zh_CN_v2.0.zip": "1b0e56cbb6c6c613060aaf6c086e0bfac5b868a6a0f549179cab6aa968b9064b",
+    "global_packs/required_resources/Distant Horizons汉化材质包2.3.6-1.16.5-1.21.10.zip": "b38e6177cf651dd54f707e8e91bd0dba311a8ad526dc7e1ff6c455229a4d9af5",
+    "global_packs/required_resources/HBNS_V2_Mod_Translation.zip": "ac377af2b49baa190827f421f8ba42d0876a109e612336ff59b8c57ca715db61",
     "global_packs/required_resources/HBNS_loading_ui_zh_cn.zip": "ee5af3184ef5808a4aa79fc5ab842475502c550d45d0d92aa1a82864163c4cf8",
     "mods/1.21.1-maid_storage_manager-1.15.6.jar": "15241ca71f6620f8b4b21189b1c092d470968afca55003a02fba6cf798f9f837",
     "mods/1.21.1-maid_useful_task-1.4.2.jar": "e9334d429ff9da4ede5b9a8d2cad0f8472c3821ba20c8ec5e6a8827a52278711",
