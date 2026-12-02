@@ -212,6 +212,8 @@
     "mods/polymorph-neoforge-1.2.0+1.21.1.jar": "4a09b7a3c8ea4f5b79acadb405a18140fe20d882e6930403c46cc7ad49c5ec06",
     "mods/powerful_dummy-21-0.0.9.jar": "28cbd4cfc4c28473a14406111480f13e2b725ff59b2f32d7d12045879e35908d",
     "mods/qr-1.21.1-neoforge-1.5.2-release.jar": "896ad549cf148ec6df5b28133737c944146081469cd8c156180d92939bb57c65",
+    "mods/ragdoll_corpse-1.21.1-0.4.0.jar": "86fee7f780560a3168440e56cb635d116d5b6dd19aececa10e0194ae5926e8f1",
+    "mods/ragdoll_reactions-1.21.1-0.8.0.jar": "aeaaa51c368e7a41589e329762ea87c4f8db258e314c847b84b185b08c285ab3",
     "mods/randomly_tp-1.21.1-neoforge-1.1.jar": "5e48ec669012de193b0b08f2c502eed7eeac9ff840efb24d48b66e6f594dfc7b",
     "mods/resourcefulconfig-neoforge-1.21-3.0.11.jar": "25b4f3502d25c535004acd4a9420272fff01d2f1e2df352239fec93fdab005d4",
     "mods/rhino-2101.2.8-build.91.jar": "1d53d962aa4dac54bcbb4f998c1845980cf194318f1d6b1580ea6ac15cce5ef3",
@@ -220,6 +222,8 @@
     "mods/sable-neoforge-1.21.1-2.0.6.jar": "9c199157843bf953a47dff625fc5bb41c01a90538d35ad18e6996bbcb8a617c2",
     "mods/sable-photomancy-1.0.1.jar": "1d0805f537f27ce3160488331755497417514a3dfb30d5ca3fdca1b000e7e920",
     "mods/sable-weighted_addons-1.0.21.jar": "5c3207779c0b753efac0a3a51fceddd512c333a94bd631c55b6227ed799354e7",
+    "mods/sable_player_ragdoll-1.21.1-0.8.1.jar": "52231de8cf20713040e948ec41c0813d8b1eab2e7ec327c1ff5da8bdc3ba33fd",
+    "mods/sable_player_ragdoll_patch-1.21.1-1.9.2.jar": "f92bee92a674ab0b0c359333781de57f00f4a8a9d5b18393a6ab4d9f45766822",
     "mods/sablejade-1.3.0.jar": "f26e974115226d83ec363e3d327e739c87ded760d781ca0538181094eb4bb9a2",
     "mods/sablephysicscompat-1.3.0.jar": "d5dbff984a89f63ac76ad9b9bedafbced87b0092f6d8ae90e30142e8427642c6",
     "mods/sentrymechanicalarm-neoforge-1.21.1-1.4.0-alpha.47.jar": "c8e1912edbb6268a4ed7e391182b561bfcd63b4ff283618e0b9a928356b23116",
@@ -720,6 +724,13 @@
       },
       "resolver": "direct_url"
     },
+    "52231de8cf20713040e948ec41c0813d8b1eab2e7ec327c1ff5da8bdc3ba33fd": {
+      "metadata": {
+        "project_id": "I3mWDgfy",
+        "version_id": "7VQ9pGev"
+      },
+      "resolver": "modrinth"
+    },
     "5450a64a7036237f449496837e08f3e5b3aa1d7974a10df43944172def75d8ff": {
       "metadata": {
         "url": "https://cdn.modrinth.com/data/Z2mXHnxP/versions/iopJiJQp/YungsBetterNetherFortresses-1.21.1-NeoForge-3.1.5.jar"
@@ -1050,6 +1061,13 @@
       },
       "resolver": "modrinth"
     },
+    "86fee7f780560a3168440e56cb635d116d5b6dd19aececa10e0194ae5926e8f1": {
+      "metadata": {
+        "project_id": "uetGbPKW",
+        "version_id": "7o7DeIN5"
+      },
+      "resolver": "modrinth"
+    },
     "888b1e6d1ada21982a75abfb4afb040c9bc2cc68777ec5fcd1199b978e3d4f8d": {
       "metadata": {
         "url": "https://cdn.modrinth.com/data/t5FRdP87/versions/AvedwcIe/YungsBetterWitchHuts-1.21.1-NeoForge-4.1.1.jar"
@@ -1245,6 +1263,13 @@
         "url": "https://cdn.modrinth.com/data/vRmao4eU/versions/vHUCtgYq/svcshare-1.21.1-2.0.0.jar"
       },
       "resolver": "direct_url"
+    },
+    "aeaaa51c368e7a41589e329762ea87c4f8db258e314c847b84b185b08c285ab3": {
+      "metadata": {
+        "project_id": "6awFMFjR",
+        "version_id": "ITBE1E6c"
+      },
+      "resolver": "modrinth"
     },
     "af6fe89a432e32347141b2b860a7b528de3dfabc8882d126005e050838f4a04a": {
       "metadata": {
@@ -1719,6 +1744,13 @@
         "url": "https://cdn.modrinth.com/data/vQLjjxNs/versions/iRKxsLXR/kaleidoscopedoll-1.4.2-neoforge%2Bmc1.21.1.jar"
       },
       "resolver": "direct_url"
+    },
+    "f92bee92a674ab0b0c359333781de57f00f4a8a9d5b18393a6ab4d9f45766822": {
+      "metadata": {
+        "project_id": "4q2Q9rk1",
+        "version_id": "xooVwSQi"
+      },
+      "resolver": "modrinth"
     },
     "fb847a37224b0b4f3272854b031eeb567f79f66892407c494d1e93f38a4cf4aa": {
       "metadata": {
