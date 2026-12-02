@@ -59,7 +59,7 @@
     "mods/YungsExtras-1.21.1-NeoForge-5.1.1.jar": "0cd26474e514f5dc3114aaf5ec7e049bcd285f0c5db191bb45223193f35df70d",
     "mods/Zeta-1.1-40.jar": "4f17d1a2b9fd6d18ddb7697aa451db7fb154053b8648f79de279ae0d7e68a2fa",
     "mods/abnormals_delight-1.21.1-6.0.3.jar": "0cf04d42006721f1a1e3342831fec5dbf2f7b6b97225b6d7cc76ffbe0f1e5f43",
-    "mods/acceleratedrendering-1.0.8-1.21.1-alpha.jar": "af5c4117f22f66d69a529c5700745442b4c96267ae0fe8dfd43c5c6bb13aca14",
+    "mods/acceleratedrecoiling-2.1.0+mc1.21.1-neoforge.jar": "49f15312164189be20b564beb693249831fb18bfdab0ff63700116bac3e07d74",
     "mods/advanced-xray-neoforge-21.0.0.jar": "7311748ea1e2239e2a289d8aa64e73c6f48ac598219791f8719336dd49a7bbb6",
     "mods/aerowear-1.0.0.jar": "0452038237d146c6c92a1ef2aa7251c146b3c779e5699b801fe050aa0d767db7",
     "mods/alloyed-3.0.9+1.21.1-neoforge.jar": "d32e68e20733859cb2fa2ca5ed3141a240a96c1aacd6259ae44afea00eb16929",
@@ -89,7 +89,7 @@
     "mods/corn_delight-1.2.10-1.21.1.jar": "825a87e6d6b8b9daa0660a0bba0d0c2d803f8cc20013fb80c4934a1e2213c700",
     "mods/cratedelight-26.07.01-1.21-neoforge.jar": "a530f387b2fc973dc730e07b516fd6d01cd9917979525ee507c62bea06d433b2",
     "mods/create-1.21.1-6.0.10.jar": "ef87fe5709f1ba1f5b8bb20a2925b5afb4669e178fd6d8bf10c167759eefe37a",
-    "mods/create-aeronautics-bundled-1.21.1-1.3.3.jar": "f430c52eedc1a20f7458c9f5b07cc212fe90869bd302c69c6dedf7b75a2a5c9f",
+    "mods/create-aeronautics-bundled-1.21.1-1.3.0.jar": "482c90e0e6fe72f33fe7abb079e5fda581cd660ee53c38c44448a64283e1044c",
     "mods/create_ratatouille-1.21.1-1.3.9-2.jar": "07ecdbe0cf38b2ded2ac0bacf020f07a5f961d002a64a8425f7e331dc8978d68",
     "mods/cuisinedelight-1.2.10.jar": "ce7e0972858e0e062cb4fedb270fe6f7410082ebb0af3ac5a8e8cc5a2dd82cd4",
     "mods/cupboard-1.21-3.5.jar": "d27298b67d74d6c95bdf1869bd60f49cfb93f33e6f14a0393be144584649c7db",
@@ -191,7 +191,7 @@
     "mods/rhino-2101.2.8-build.91.jar": "1d53d962aa4dac54bcbb4f998c1845980cf194318f1d6b1580ea6ac15cce5ef3",
     "mods/roadweaver-neoforge-2.3.2-1.21.1.jar": "e3537faea7b76a13abd2e7b84b80381ad70f24a145bb09f820d69f66daeb75b0",
     "mods/rusticdelight-neoforge-1.21-1.7.1.jar": "ad3d796132984a8d06184d7c9543d6f8b87df4dac33a5dd9b8f124e95afe6801",
-    "mods/sable-neoforge-1.21.1-2.0.6.jar": "9c199157843bf953a47dff625fc5bb41c01a90538d35ad18e6996bbcb8a617c2",
+    "mods/sable-neoforge-1.21.1-2.0.3.jar": "da6c3b66238586603d1dcaa2afb012d36815fbce0a2d5938fbb2936701d42279",
     "mods/sable-photomancy-1.0.1.jar": "1d0805f537f27ce3160488331755497417514a3dfb30d5ca3fdca1b000e7e920",
     "mods/sable-weighted_addons-1.0.21.jar": "5c3207779c0b753efac0a3a51fceddd512c333a94bd631c55b6227ed799354e7",
     "mods/sable_player_ragdoll-1.21.1-0.8.1.jar": "52231de8cf20713040e948ec41c0813d8b1eab2e7ec327c1ff5da8bdc3ba33fd",
@@ -202,13 +202,14 @@
     "mods/skinlayers3d-neoforge-1.11.1-mc1.21.1.jar": "c825d6acd41a983217f410c6d51c6557e3afc35131f6da0aa6dcd07e67cfa52c",
     "mods/slavic_delight-0.3.2.jar": "bc91971263027ee679dbdf87a91e8701b0a72e418a5154468bf9293284c14717",
     "mods/smithingtemplateviewer-1.0.4.jar": "ab08b7e4cef635d095d244bae3dffa844b73748efa68450637120f332fc63f9f",
-    "mods/sodium-neoforge-0.8.14-beta.3+mc1.21.1.jar": "55c311153a0a5e4053c1ad5e8b108603a1aa2e7f32b20ddc04b82b9e780bda79",
+    "mods/sodium-neoforge-0.8.13+mc1.21.1.jar": "575d187b15328d7bddd8a9b1bee64333c22c14735f5780ec49eac0cd5503c08d",
     "mods/solmaiddream-1.0.1.jar": "35751f884d89452a1ff430f9904b927f6424d43b4eaecaa4a493c5ea2378b903",
     "mods/sophisticatedbackpacks-1.21.1-3.26.21.2249.jar": "8abc4b23b1feec31d11b98807ccb2961d46060f30b858f22dfeb1cb28009136d",
     "mods/sophisticatedcore-1.21.1-1.5.38.2484.jar": "5e37619dd10627ec1cef38136c2dfb82e7611745494ddb70f47171e9b35910f9",
     "mods/sophisticatedstorage-1.21.1-1.6.19.2234.jar": "763b0bcdf835368edb5aaa38a70709d1f8a40082bfb3ad6b2d9cbf1044fa8817",
     "mods/spark-1.10.124-neoforge.jar": "647e8a81afbe414dba1df4ba15fd06c5d32d4cb544e68828405e8e074c2e16db",
     "mods/spear-backport-neoforge-1.8.0-1.21.1.jar": "7c4d77eab65359950c33d7d32189359277651fff30f11c5c3d7b638ec5e86df4",
+    "mods/stellarcreateoptimization-neoforge-1.21.1-1.1.4.jar": "49d48ba614bb6fae1343d273128535daad5a2c77258f9873cbc00d194c8ec9c6",
     "mods/structure_layout_optimizer-neoforge-1.0.13.jar": "6901b4ea78ac7ae91b9ae244b031c897731a32db03f436d22eb00a2ce83f35cf",
     "mods/supermartijn642configlib-1.1.8-neoforge-mc1.21.jar": "d2ba7b839a2268e4e223457e813d11aa2476c3bf708a7bba691d8fc851778a4b",
     "mods/supermartijn642corelib-1.1.26a-neoforge-mc1.21.jar": "f7e032e74ab404062e2fa2fe224ba97e29b8f618ffbbdcf4cecb01076b3a41b6",
@@ -535,9 +536,22 @@
       },
       "resolver": "modrinth"
     },
+    "482c90e0e6fe72f33fe7abb079e5fda581cd660ee53c38c44448a64283e1044c": {
+      "metadata": {
+        "project_id": "oWaK0Q19",
+        "version_id": "w7zlLnea"
+      },
+      "resolver": "modrinth"
+    },
     "488f33216030c1cb0baa33e59de3d657d08d5795a6c2080c8c8bbbc133fc8757": {
       "metadata": {
         "url": "https://cdn.modrinth.com/data/gvQqBUqZ/versions/DDUrRVCA/lithium-neoforge-0.15.4%2Bmc1.21.1.jar"
+      },
+      "resolver": "direct_url"
+    },
+    "49d48ba614bb6fae1343d273128535daad5a2c77258f9873cbc00d194c8ec9c6": {
+      "metadata": {
+        "url": "https://github.com/HiBer2007/hbns-built-mods/releases/download/v0.3-cf-mods/stellarcreateoptimization-neoforge-1.21.1-1.1.4.jar"
       },
       "resolver": "direct_url"
     },
@@ -546,6 +560,13 @@
         "url": "https://cdn.modrinth.com/data/YdVBZMNR/versions/osOVp4EJ/justplayerheads-1.21.1-4.5.jar"
       },
       "resolver": "direct_url"
+    },
+    "49f15312164189be20b564beb693249831fb18bfdab0ff63700116bac3e07d74": {
+      "metadata": {
+        "project_id": "mMXtqi5e",
+        "version_id": "3S3QkFmq"
+      },
+      "resolver": "modrinth"
     },
     "49f61b54e38298d90bccd22d23af4ae2a43a5c260c97f2c90941845f11bd0aff": {
       "metadata": {
@@ -628,18 +649,18 @@
       },
       "resolver": "direct_url"
     },
-    "55c311153a0a5e4053c1ad5e8b108603a1aa2e7f32b20ddc04b82b9e780bda79": {
-      "metadata": {
-        "project_id": "AANobbMI",
-        "version_id": "sDssEy9Z"
-      },
-      "resolver": "modrinth"
-    },
     "5625930dfb3240820d6e4ecf55fff0c39f70ce782fad117a4d418251184c7be0": {
       "metadata": {
         "url": "https://cdn.modrinth.com/data/HjmxVlSr/versions/Go3nbneL/YungsBetterMineshafts-1.21.1-NeoForge-5.1.1.jar"
       },
       "resolver": "direct_url"
+    },
+    "575d187b15328d7bddd8a9b1bee64333c22c14735f5780ec49eac0cd5503c08d": {
+      "metadata": {
+        "project_id": "AANobbMI",
+        "version_id": "uMOpc5uV"
+      },
+      "resolver": "modrinth"
     },
     "598781933726c596ac95a4dc960861af0746d5713a12fb8a05d4b8cef45ec48d": {
       "metadata": {
@@ -819,6 +840,12 @@
       },
       "resolver": "direct_url"
     },
+    "7540bca199f056383f3c153b21e74fe41849f2f30513ebd9c60ab809684f1256": {
+      "metadata": {
+        "url": "https://mediafilez.forgecdn.net/files/9926/271/stellarcreateoptimization-neoforge-1.21.1-1.1.4.jar"
+      },
+      "resolver": "direct_url"
+    },
     "763b0bcdf835368edb5aaa38a70709d1f8a40082bfb3ad6b2d9cbf1044fa8817": {
       "metadata": {
         "url": "https://cdn.modrinth.com/data/hMlaZH8f/versions/acJAaBrG/sophisticatedstorage-1.21.1-1.6.19.2234.jar"
@@ -958,12 +985,6 @@
     "9ab82d9bdbc8d9a08b80bc2023e1d886f6335b92f937d3afac878c9ea995dc33": {
       "metadata": {
         "url": "https://cdn.modrinth.com/data/u6dRKJwZ/versions/1vC6z8wV/jei-1.21.1-neoforge-19.70.0.469.jar"
-      },
-      "resolver": "direct_url"
-    },
-    "9c199157843bf953a47dff625fc5bb41c01a90538d35ad18e6996bbcb8a617c2": {
-      "metadata": {
-        "url": "https://cdn.modrinth.com/data/T9PomCSv/versions/fg9dTRz9/sable-neoforge-1.21.1-2.0.6.jar"
       },
       "resolver": "direct_url"
     },
@@ -1314,6 +1335,13 @@
       },
       "resolver": "direct_url"
     },
+    "da6c3b66238586603d1dcaa2afb012d36815fbce0a2d5938fbb2936701d42279": {
+      "metadata": {
+        "project_id": "T9PomCSv",
+        "version_id": "1L6XJqnY"
+      },
+      "resolver": "modrinth"
+    },
     "dbe5de45f5cd60c0e5e47af14e6d564534a98456e973cf670cb881f6938eee92": {
       "metadata": {
         "url": "https://cdn.modrinth.com/data/gedNE4y2/versions/HJZB6bmA/player-animation-lib-forge-2.0.4%2B1.21.1.jar"
@@ -1407,13 +1435,6 @@
         "url": "https://cdn.modrinth.com/data/VYRu7qmG/versions/f8lSH3bs/observable-5.4.4.jar"
       },
       "resolver": "direct_url"
-    },
-    "f430c52eedc1a20f7458c9f5b07cc212fe90869bd302c69c6dedf7b75a2a5c9f": {
-      "metadata": {
-        "project_id": "oWaK0Q19",
-        "version_id": "demX2roU"
-      },
-      "resolver": "modrinth"
     },
     "f5621ef59ba29deab7eee61e5530a0dfecb51b1b12b6e007f42102cb5b4e7592": {
       "metadata": {

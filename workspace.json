@@ -117,6 +117,7 @@
       "mods": "mirror",
       "saves": "incremental_overwrite",
       "screenshots": "skip",
+      "shaderpacks": "incremental_add",
       "tools": "incremental_overwrite"
     }
   },
