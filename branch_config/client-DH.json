@@ -17,7 +17,7 @@
     "mods/CreativeCore_NEOFORGE_v2.13.54_mc1.21.1.jar": "fcfe3efb65f98d6ff5c9bbc3b4db69ef7971797d2c656d5e607238d48ba07239",
     "mods/DistantHorizons-3.3.3-1.21.1-fabric-neoforge.jar": "864e70def5b0d54d619b940b66bb2784e91d3f3fc253064fdc1b3fc5786cbfab",
     "mods/EggDelight-v1.2-1.21.1.jar": "ec116c6c6d779af199080db97fcd481ddbf0fe7c5e6312b689611b345798e465",
-    "mods/FarmersDelight-1.21.1-1.3.2.jar": "8ff438d62e1fce61542945faae45975d823e04bd6e73a07a121ea05ce2f03de7",
+    "mods/FarmersDelight-1.21.1-1.3.4.jar": "139ad7696462c89c03eea463f805abffa552526c5dadaadae221dd9624cb197c",
     "mods/ForgeConfigAPIPort-v21.1.6-1.21.1-NeoForge.jar": "1fffe12e3e8343ef52d306ee29f7d6f6724d47a185a375c4a3c75aab3894c68d",
     "mods/ForgedPaginatedAdvancements-0.0.2+1.21.1.jar": "9f1ed754d136f911a4a04b679343a7b267ee09a050834cab7d07be3478248c69",
     "mods/GlitchCore-neoforge-1.21.1-2.1.0.2.jar": "59d2a3fb3d6877e43018fd6a2b199d526074a864276a5f49091409a1cdc62fae",
@@ -44,7 +44,6 @@
     "mods/Re-Avaritia-neoforge-1.21.1-1.3.9.9-release.jar": "79cdc9dfc91ec4672361f521c3191647aa007b5245a02cc1091d3f8af81c1034",
     "mods/Ribbits-1.21.1-NeoForge-4.1.6.jar": "794223f5a91b8b80a962754b5180ec3e2472db6941e9b6c1cdd49324df628389",
     "mods/SeedDelight-NeoForge-1.21-1.0.1 (1).jar": "3a830d9f9c586fde5688078f739354ff04f19cf8caf4c07eeb1e774b3d66473c",
-    "mods/SimpleVoiceChatScroll-0.0.2+mc1.21.1-universal.jar": "e9c36ece8c8b08152c7a40590986f7792c73dd8ee0074892c400a731a05e018f",
     "mods/SodiumExtraInformation-neoforge-2.7.0.jar": "0bc053c5efd8e26b59a26f4ac8084ff7080d7a08621feb610c08f8d6b9743172",
     "mods/TerraBlender-neoforge-1.21.1-4.1.0.8.jar": "0c49b5ef447a7f09100e9a210888a7347fbda0aa75322063991f6063b25fe3f9",
     "mods/Terralith_1.21.1_v2.6.2_Neoforge.jar": "d38bd304897731b42f6c013cdc07e082e74411e80c74aabcee385251beb3b546",
@@ -143,6 +142,7 @@
     "mods/geckolib-neoforge-1.21.1-4.9.5.jar": "a2d5340c5977a5fbfc74df12f6b43f9ed8f13960310b38863b87836775e3a6ca",
     "mods/globalpacks-neoforge-1.21.1-21.0.6.jar": "598781933726c596ac95a4dc960861af0746d5713a12fb8a05d4b8cef45ec48d",
     "mods/gpumemleakfix-1.21-1.8.jar": "4bd0682e26b8d4ba78442ce8d969fc7fa3cac2c21fc600de34a54b2ff7814931",
+    "mods/hbns_early_loading_screen-1.0.1.jar": "0eb5ef24fa7874ba012b760c4170763a7f7d4619715350148c026a3275f9477d",
     "mods/hearthandharvest-1.21.1-1.4.3.jar": "1215da4cd0d75e547e70f82c51a7fd5db026cc1fbe7bd318346921a36b918c31",
     "mods/imguimc-neoforge-1.2.5+mc1.21.1.jar": "cdd301a76a616bbed73c20e65cf8f4f81087fcddcbffbb51e461193ec4ac6e4a",
     "mods/immersive_melodies-neoforge-0.8.4+1.21.1.jar": "05f47b74be4ee5dc578c14b703f1775df4ed44042573c790b96c1e03a52ca29e",
@@ -227,7 +227,7 @@
     "mods/sable_player_ragdoll_patch-1.21.1-1.9.2.jar": "f92bee92a674ab0b0c359333781de57f00f4a8a9d5b18393a6ab4d9f45766822",
     "mods/sablejade-1.3.0.jar": "f26e974115226d83ec363e3d327e739c87ded760d781ca0538181094eb4bb9a2",
     "mods/sablephysicscompat-1.3.0.jar": "d5dbff984a89f63ac76ad9b9bedafbced87b0092f6d8ae90e30142e8427642c6",
-    "mods/sentrymechanicalarm-neoforge-1.21.1-1.4.0-alpha.47.jar": "c8e1912edbb6268a4ed7e391182b561bfcd63b4ff283618e0b9a928356b23116",
+    "mods/sentrymechanicalarm-neoforge-1.21.1-1.4.0-alpha.47-tacz13.jar": "d9ba4e1efd1926a0a45c4422153015ab07ce10bde3d716b7c5358d67adf9cfae",
     "mods/shulkerboxslot-neoforge-6.0.0+1.21.1.jar": "980fb5a7a726698eafdb24ec06809c209ab497982941dcb00d358ed8d6f1baf9",
     "mods/skinlayers3d-neoforge-1.11.1-mc1.21.1.jar": "c825d6acd41a983217f410c6d51c6557e3afc35131f6da0aa6dcd07e67cfa52c",
     "mods/slavic_delight-0.3.2.jar": "bc91971263027ee679dbdf87a91e8701b0a72e418a5154468bf9293284c14717",
@@ -268,7 +268,6 @@
     "mods/watermedia_binaries-3.0.1.jar": "a4dc90cd1a274e8978dba8ab6d8e33ebc5d2746e66f9c300bc943ff06148789f",
     "mods/waystones-neoforge-1.21.1-21.1.47.jar": "1b6afa9fd9ec3e2153001353e6a16e84c8d6c94a17257acc61ff3286c5518353",
     "mods/xaerominimap-neoforge-1.21.1-26.6.0.jar": "d3398221b2262abfe2d394b588122e5b3fd2e4d8c4bf66a5fd357352fcf51b2e",
-    "mods/xaeroregions-1.0.4.jar": "cd8fb52ad36faec30cd32b42d152d60099a6187c9a224e6feb0bc9ff477d8cce",
     "mods/xaeros-playerposition-neoforge-1.21.1-1.0.0.jar": "45efe41a5ffc4e6860af1e27f4ca62d90bab08ef7b88085fc2eb843219467407",
     "mods/xaeroworldmap-neoforge-1.21.1-1.47.0.jar": "6a42b6f01bd96b496e5fcc07d4541bad1a699d9ec8ad58ad40d5dcfe23a7d4c7",
     "mods/yeetusexperimentus-neoforge-87.0.0.jar": "9117db8b5905abf18f64fdf8f8d8ca5a91c23abd0a7fa2c9986c21aa17d74e75",
@@ -1155,13 +1154,6 @@
       },
       "resolver": "direct_url"
     },
-    "8ff438d62e1fce61542945faae45975d823e04bd6e73a07a121ea05ce2f03de7": {
-      "metadata": {
-        "project_id": "R2OftAxM",
-        "version_id": "GbNuOZ4S"
-      },
-      "resolver": "modrinth"
-    },
     "9117db8b5905abf18f64fdf8f8d8ca5a91c23abd0a7fa2c9986c21aa17d74e75": {
       "metadata": {
         "url": "https://cdn.modrinth.com/data/HaaH232J/versions/Pp0TjcvD/yeetusexperimentus-neoforge-87.0.0.jar"
@@ -1435,12 +1427,6 @@
       },
       "resolver": "modrinth"
     },
-    "c8e1912edbb6268a4ed7e391182b561bfcd63b4ff283618e0b9a928356b23116": {
-      "metadata": {
-        "url": "https://github.com/HiBer2007/Create-SentryMechanicalArm1.21.1/releases/download/v1.4.0-alpha.47-hbns/sentrymechanicalarm-neoforge-1.21.1-1.4.0-alpha.47.jar"
-      },
-      "resolver": "direct_url"
-    },
     "ca517aa9062b916a446a5424c643176ca845b95add682aca980efe298b2b44df": {
       "metadata": {
         "url": "https://cdn.modrinth.com/data/9eGKb6K1/versions/iR08ksVF/voicechat-neoforge-1.21.1-2.6.27.jar"
@@ -1476,13 +1462,6 @@
         "url": "https://cdn.modrinth.com/data/PWcQ3kcp/versions/WvDm67vr/exposure_catalog-neoforge-1.1.2.jar"
       },
       "resolver": "direct_url"
-    },
-    "cd8fb52ad36faec30cd32b42d152d60099a6187c9a224e6feb0bc9ff477d8cce": {
-      "metadata": {
-        "project_id": "1PguXp5G",
-        "version_id": "t0RS4sP8"
-      },
-      "resolver": "modrinth"
     },
     "cdcf8fe0e08c75261048d43c6ed4898972d23e096dd04a2524c136f06416ab02": {
       "metadata": {
@@ -1606,6 +1585,12 @@
       },
       "resolver": "direct_url"
     },
+    "d9ba4e1efd1926a0a45c4422153015ab07ce10bde3d716b7c5358d67adf9cfae": {
+      "metadata": {
+        "url": "https://github.com/HiBer2007/hbns-built-mods/releases/download/v0.4-sentry-tacz13/sentrymechanicalarm-neoforge-1.21.1-1.4.0-alpha.47-tacz13.jar"
+      },
+      "resolver": "direct_url"
+    },
     "da6c3b66238586603d1dcaa2afb012d36815fbce0a2d5938fbb2936701d42279": {
       "metadata": {
         "project_id": "T9PomCSv",
@@ -1685,12 +1670,6 @@
     "e9334d429ff9da4ede5b9a8d2cad0f8472c3821ba20c8ec5e6a8827a52278711": {
       "metadata": {
         "url": "https://cdn.modrinth.com/data/J8yr3TFW/versions/Dzmtc4cF/1.21.1-maid_useful_task-1.4.2.jar"
-      },
-      "resolver": "direct_url"
-    },
-    "e9c36ece8c8b08152c7a40590986f7792c73dd8ee0074892c400a731a05e018f": {
-      "metadata": {
-        "url": "https://cdn.modrinth.com/data/QoecypKr/versions/8CWqubXb/SimpleVoiceChatScroll-0.0.2%2Bmc1.21.1-universal.jar"
       },
       "resolver": "direct_url"
     },
