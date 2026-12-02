@@ -124,6 +124,7 @@
     "mods/hearthandharvest-1.21.1-1.4.3.jar": "1215da4cd0d75e547e70f82c51a7fd5db026cc1fbe7bd318346921a36b918c31",
     "mods/heavygear-1.0.1-neoforge-1.21.1.jar": "7c056f31daf59d4e5e38c0771625c5f9ee391d755882a51f2d64578b56ec51b6",
     "mods/immersive_melodies-neoforge-0.8.4+1.21.1.jar": "05f47b74be4ee5dc578c14b703f1775df4ed44042573c790b96c1e03a52ca29e",
+    "mods/immersive_portals-6.0.7-all.jar": "a7ec4e0fded029f5ed445b297857e907346591a5805d595f1734a2773c8b403d",
     "mods/jearchaeology-1.21.0-1.1.5.jar": "a931fe7d7418c94d37eb8685c71a45507c2307b2e335680d9d12834db344a31f",
     "mods/jei-1.21.1-neoforge-19.70.0.469.jar": "9ab82d9bdbc8d9a08b80bc2023e1d886f6335b92f937d3afac878c9ea995dc33",
     "mods/jepp-1.21-1.2.0.jar": "0ac04f72567bcd8a62acdda296911cf72ea4f4f39fe69e5b1fec7fc6eeeb5ff2",
@@ -1024,6 +1025,13 @@
         "url": "https://cdn.modrinth.com/data/jmJ87gsb/versions/xde79BbO/delightfulcreators-1.2.1.jar"
       },
       "resolver": "direct_url"
+    },
+    "a7ec4e0fded029f5ed445b297857e907346591a5805d595f1734a2773c8b403d": {
+      "metadata": {
+        "project_id": "zf4Szzx2",
+        "version_id": "HbBv6YVB"
+      },
+      "resolver": "modrinth"
     },
     "a931fe7d7418c94d37eb8685c71a45507c2307b2e335680d9d12834db344a31f": {
       "metadata": {
