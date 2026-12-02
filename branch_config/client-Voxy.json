@@ -15,7 +15,6 @@
     "mods/Chunky-NeoForge-1.4.23.jar": "d72f235cf1f56f2c374f52c00bdda5034524b28142305a84cfc123a3f92ad274",
     "mods/CodeChickenLib-1.21.1-4.6.1.529.jar": "8c453d5c49092860e9d7a692eb858ea54c15d0f9598daae524f9590f8edf276f",
     "mods/CreativeCore_NEOFORGE_v2.13.54_mc1.21.1.jar": "fcfe3efb65f98d6ff5c9bbc3b4db69ef7971797d2c656d5e607238d48ba07239",
-    "mods/CustomSkinLoader_Universal-15.1.jar": "c8769a38b3cc1da2a7b2f5827d1a53a24cd1ef6d0784b1eb545569f5882a2ffb",
     "mods/EggDelight-v1.2-1.21.1.jar": "ec116c6c6d779af199080db97fcd481ddbf0fe7c5e6312b689611b345798e465",
     "mods/FarmersDelight-1.21.1-1.3.2.jar": "8ff438d62e1fce61542945faae45975d823e04bd6e73a07a121ea05ce2f03de7",
     "mods/ForgeConfigAPIPort-v21.1.6-1.21.1-NeoForge.jar": "1fffe12e3e8343ef52d306ee29f7d6f6724d47a185a375c4a3c75aab3894c68d",
@@ -1354,12 +1353,6 @@
         "version_id": "lWa5oHuK"
       },
       "resolver": "modrinth"
-    },
-    "c8769a38b3cc1da2a7b2f5827d1a53a24cd1ef6d0784b1eb545569f5882a2ffb": {
-      "metadata": {
-        "url": "https://cdn.modrinth.com/data/idMHQ4n2/versions/yyYvYfZI/CustomSkinLoader_Universal-15.1.jar"
-      },
-      "resolver": "direct_url"
     },
     "c8e1912edbb6268a4ed7e391182b561bfcd63b4ff283618e0b9a928356b23116": {
       "metadata": {
