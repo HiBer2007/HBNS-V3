@@ -1,5 +1,5 @@
 {
-  "_comment": "锚点：九宫格 top_left/top_center/.../bottom_right，或组件相对 bar_top_left/bar_top_right/bar_bottom_left/bar_bottom_right",
+  "_comment": "锚点：九宫格 top_left/top_center/.../bottom_right；bar_top_left/bar_top_right/bar_bottom_left/bar_bottom_right 表示「垂直对齐进度条区块的顶/底、水平贴屏幕最左/最右」",
   "rotateSeconds": 6,
   "tips": [
     {
@@ -23,7 +23,7 @@
       "text": "载入中…",
       "anchor": "bar_top_left",
       "offset": [
-        0,
+        8,
         -6
       ]
     }

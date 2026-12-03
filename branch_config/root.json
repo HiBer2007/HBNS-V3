@@ -5,6 +5,7 @@
     "path": ""
   },
   "file_manifest": {
+    "config/hbns_loading/tips.json": "155af8098a6d755b175d76912a9bb10632d474a94276624c5c236f8deea16e3e",
     "global_packs/required_data/CCA_Liquit_burn_FIX.zip": "ec2e369129fc49c968a6a7b9672d3e1cc22f2b067793277212fbd4a45fb5d009",
     "global_packs/required_data/CCA_Liquit_burn_capable_for_TFMG.zip": "b59610b6cd20d43b4070d2a8bfbc4e491180aec7b4e9eacf21aa8bf6017a8ffb",
     "global_packs/required_data/createoreexcavation-1.20-1.7-hotfix3.zip": "75cbcbf3ffab74bfe60c14a53eefef645c9f702b7e556f3e2c98324115824199",
@@ -120,7 +121,8 @@
     "mods/geckolib-neoforge-1.21.1-4.9.5.jar": "a2d5340c5977a5fbfc74df12f6b43f9ed8f13960310b38863b87836775e3a6ca",
     "mods/globalpacks-neoforge-1.21.1-21.0.6.jar": "598781933726c596ac95a4dc960861af0746d5713a12fb8a05d4b8cef45ec48d",
     "mods/gpumemleakfix-1.21-1.8.jar": "4bd0682e26b8d4ba78442ce8d969fc7fa3cac2c21fc600de34a54b2ff7814931",
-    "mods/hbns_early_loading_screen-1.0.3.jar": "67655210be7645e514ab3b0a26dd43ec7fcb41764ef9ffb20213c40710b664c9",
+    "mods/hbns_early_loading_screen-1.0.4.jar": "22bfcc22c370ffcd21e3e86367f101e4ca007d3c28e115984055985f6689ac37",
+    "mods/hbns_main_loading_gui-1.0.0.jar": "692e9e354ee58507743e8a63c3f93599b080bbccdf60b14bb322a45b0a851066",
     "mods/hearthandharvest-1.21.1-1.4.3.jar": "1215da4cd0d75e547e70f82c51a7fd5db026cc1fbe7bd318346921a36b918c31",
     "mods/heavygear-1.0.1-neoforge-1.21.1.jar": "7c056f31daf59d4e5e38c0771625c5f9ee391d755882a51f2d64578b56ec51b6",
     "mods/immersive_melodies-neoforge-0.8.4+1.21.1.jar": "05f47b74be4ee5dc578c14b703f1775df4ed44042573c790b96c1e03a52ca29e",
