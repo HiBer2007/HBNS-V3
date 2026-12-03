@@ -1,0 +1,31 @@
+{
+  "_comment": "锚点：九宫格 top_left/top_center/.../bottom_right，或组件相对 bar_top_left/bar_top_right/bar_bottom_left/bar_bottom_right",
+  "rotateSeconds": 6,
+  "tips": [
+    {
+      "text": "按 O 打开任务书",
+      "anchor": "top_left",
+      "offset": [
+        8,
+        8
+      ]
+    },
+    {
+      "text": "本服支持语音聊天（默认 V 键）",
+      "anchor": "bottom_left",
+      "offset": [
+        8,
+        -12
+      ],
+      "color": "#93A0C0"
+    },
+    {
+      "text": "载入中…",
+      "anchor": "bar_top_left",
+      "offset": [
+        0,
+        -6
+      ]
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "_comment": "加载界面主题。背景集合放在 config/hbns_loading/media/\u003c命名空间\u003e/\u003c集合\u003e/ 下，set 写 \u0027命名空间:集合\u0027。 type 支持 image / slideshow / video；后两者未就绪时先显示默认渐变背景，就绪后渐变切入。",
+  "active": "hbns_v3:default",
+  "themes": {
+    "hbns_v3:default": {
+      "background": {
+        "type": "image",
+        "set": "hbns_v3:main",
+        "intervalSeconds": 8,
+        "fadeSeconds": 1.2,
+        "darken": 0.35
+      },
+      "colors": {
+        "bgTop": "#080C18",
+        "bgBottom": "#141C30",
+        "accent": "#5B8CFF",
+        "track": "#1B2440",
+        "ok": "#4ADE80",
+        "text": "#E8ECF8",
+        "dim": "#93A0C0"
+      },
+      "barBackdrop": {
+        "enabled": true,
+        "color": "#000000",
+        "alpha": 0.45,
+        "topFade": 0.35,
+        "padding": 8
+      }
+    }
+  },
+  "assignments": {
+    "main_loading": "hbns_v3:default",
+    "world_loading": "hbns_v3:default"
+  }
+}
