@@ -15,6 +15,7 @@
     "mods/Chunky-NeoForge-1.4.23.jar": "d72f235cf1f56f2c374f52c00bdda5034524b28142305a84cfc123a3f92ad274",
     "mods/CodeChickenLib-1.21.1-4.6.1.529.jar": "8c453d5c49092860e9d7a692eb858ea54c15d0f9598daae524f9590f8edf276f",
     "mods/CreativeCore_NEOFORGE_v2.13.54_mc1.21.1.jar": "fcfe3efb65f98d6ff5c9bbc3b4db69ef7971797d2c656d5e607238d48ba07239",
+    "mods/CustomSkinLoader_Universal-15.1.jar": "c8769a38b3cc1da2a7b2f5827d1a53a24cd1ef6d0784b1eb545569f5882a2ffb",
     "mods/DistantHorizons-3.3.3-1.21.1-fabric-neoforge.jar": "864e70def5b0d54d619b940b66bb2784e91d3f3fc253064fdc1b3fc5786cbfab",
     "mods/EggDelight-v1.2-1.21.1.jar": "ec116c6c6d779af199080db97fcd481ddbf0fe7c5e6312b689611b345798e465",
     "mods/FarmersDelight-1.21.1-1.3.4.jar": "139ad7696462c89c03eea463f805abffa552526c5dadaadae221dd9624cb197c",
@@ -44,6 +45,7 @@
     "mods/Re-Avaritia-neoforge-1.21.1-1.3.9.9-release.jar": "79cdc9dfc91ec4672361f521c3191647aa007b5245a02cc1091d3f8af81c1034",
     "mods/Ribbits-1.21.1-NeoForge-4.1.6.jar": "794223f5a91b8b80a962754b5180ec3e2472db6941e9b6c1cdd49324df628389",
     "mods/SeedDelight-NeoForge-1.21-1.0.1 (1).jar": "3a830d9f9c586fde5688078f739354ff04f19cf8caf4c07eeb1e774b3d66473c",
+    "mods/ShoulderSurfing-NeoForge-1.21.1-5.3.1.jar": "d4abd2b8e36e37e4f165ea64c5c581de75cf16337655f684f8bda94be7a36438",
     "mods/SodiumExtraInformation-neoforge-2.7.0.jar": "0bc053c5efd8e26b59a26f4ac8084ff7080d7a08621feb610c08f8d6b9743172",
     "mods/TerraBlender-neoforge-1.21.1-4.1.0.8.jar": "0c49b5ef447a7f09100e9a210888a7347fbda0aa75322063991f6063b25fe3f9",
     "mods/Terralith_1.21.1_v2.6.2_Neoforge.jar": "d38bd304897731b42f6c013cdc07e082e74411e80c74aabcee385251beb3b546",
@@ -231,6 +233,7 @@
     "mods/sentrymechanicalarm-neoforge-1.21.1-1.4.0-alpha.48.jar": "300914fb657e172cb9026c23e868ec2ea0daaefefa52437e8b784b21e2a06b52",
     "mods/shulkerboxslot-neoforge-6.0.0+1.21.1.jar": "980fb5a7a726698eafdb24ec06809c209ab497982941dcb00d358ed8d6f1baf9",
     "mods/skinlayers3d-neoforge-1.11.1-mc1.21.1.jar": "c825d6acd41a983217f410c6d51c6557e3afc35131f6da0aa6dcd07e67cfa52c",
+    "mods/skinlayers3d-neoforge-1.11.4-mc1.21.1.jar": "0b6594418245efbe4ae2cf7fde133878d56a4c41eff06e231ba7e1a233e0b615",
     "mods/slavic_delight-0.3.2.jar": "bc91971263027ee679dbdf87a91e8701b0a72e418a5154468bf9293284c14717",
     "mods/smithingtemplateviewer-1.0.4.jar": "ab08b7e4cef635d095d244bae3dffa844b73748efa68450637120f332fc63f9f",
     "mods/smsn-neoforge-1.2.3+mc1.21.1.jar": "f5ff915d03ef6a56fbdfd6d98a4f3c43fb6a64355076e24207c65e474d7a0658",
@@ -335,6 +338,13 @@
         "url": "https://cdn.modrinth.com/data/wv3GcUL1/versions/eZHn7IgC/just_sink-neoforge-1.2.7-1.21.1.jar"
       },
       "resolver": "direct_url"
+    },
+    "0b6594418245efbe4ae2cf7fde133878d56a4c41eff06e231ba7e1a233e0b615": {
+      "metadata": {
+        "project_id": "zV5r3pPn",
+        "version_id": "GJTnQGfe"
+      },
+      "resolver": "modrinth"
     },
     "0bc053c5efd8e26b59a26f4ac8084ff7080d7a08621feb610c08f8d6b9743172": {
       "metadata": {
@@ -1441,6 +1451,13 @@
       },
       "resolver": "modrinth"
     },
+    "c8769a38b3cc1da2a7b2f5827d1a53a24cd1ef6d0784b1eb545569f5882a2ffb": {
+      "metadata": {
+        "project_id": "idMHQ4n2",
+        "version_id": "yyYvYfZI"
+      },
+      "resolver": "modrinth"
+    },
     "ca517aa9062b916a446a5424c643176ca845b95add682aca980efe298b2b44df": {
       "metadata": {
         "url": "https://cdn.modrinth.com/data/9eGKb6K1/versions/iR08ksVF/voicechat-neoforge-1.21.1-2.6.27.jar"
@@ -1555,6 +1572,13 @@
         "url": "https://cdn.modrinth.com/data/n6PXGAoM/versions/L2K41Cw5/betterstats-3.13.9%2Bneoforge-1.21.1-rev.1.jar"
       },
       "resolver": "direct_url"
+    },
+    "d4abd2b8e36e37e4f165ea64c5c581de75cf16337655f684f8bda94be7a36438": {
+      "metadata": {
+        "project_id": "kepjj2sy",
+        "version_id": "ESA9aXtk"
+      },
+      "resolver": "modrinth"
     },
     "d4f9576b6593db9486a89d35c1d84c31ee89141d99dbae2aa470350ab53c4e09": {
       "metadata": {
