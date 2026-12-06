@@ -1,31 +1,30 @@
 {
-  "_comment": "锚点：九宫格 top_left/top_center/.../bottom_right；bar_top_left/bar_top_right/bar_bottom_left/bar_bottom_right 表示「垂直对齐进度条区块的顶/底、水平贴屏幕最左/最右」",
+  "_comment": "所有提示固定在右下角、自动向上堆叠（间距随字号缩放）。文案里 {key:<按键映射名>} 运行时替换成玩家实际绑定的按键；always=true 的提示常驻显示、不参与轮播。",
   "rotateSeconds": 6,
   "tips": [
     {
-      "text": "按 O 打开任务书",
-      "anchor": "top_left",
-      "offset": [
-        8,
-        8
-      ]
+      "text": "载入中…",
+      "anchor": "bottom_right",
+      "offset": [-8, -8],
+      "always": true
     },
     {
-      "text": "本服支持语音聊天（默认 V 键）",
-      "anchor": "bottom_left",
-      "offset": [
-        8,
-        -12
-      ],
+      "text": "按 {key:key.chunksmith_modern_gui.open} 打开指令面板",
+      "anchor": "bottom_right",
+      "offset": [-8, -8],
       "color": "#93A0C0"
     },
     {
-      "text": "载入中…",
-      "anchor": "bar_top_left",
-      "offset": [
-        8,
-        -6
-      ]
+      "text": "本服支持语音聊天（默认 {key:key.voice_chat}）",
+      "anchor": "bottom_right",
+      "offset": [-8, -8],
+      "color": "#93A0C0"
+    },
+    {
+      "text": "按 {key:key.jump} 跳跃",
+      "anchor": "bottom_right",
+      "offset": [-8, -8],
+      "color": "#93A0C0"
     }
   ]
 }

@@ -5,7 +5,8 @@
     "path": ""
   },
   "file_manifest": {
-    "config/hbns_loading/tips.json": "155af8098a6d755b175d76912a9bb10632d474a94276624c5c236f8deea16e3e",
+    "config/hbns_loading/theme.json": "d9ccbc4affb5a521e5bf04bd457c142c75e3f36760ae8846f7ee67ef21bbdf61",
+    "config/hbns_loading/tips.json": "b681db04f6c633c982e33e6649713db95a82da21ae5babc6db6092f076b89376",
     "mods/1.21.1-maid_storage_manager-1.15.6.jar": "15241ca71f6620f8b4b21189b1c092d470968afca55003a02fba6cf798f9f837",
     "mods/1.21.1-maid_useful_task-1.4.2.jar": "e9334d429ff9da4ede5b9a8d2cad0f8472c3821ba20c8ec5e6a8827a52278711",
     "mods/AdvancedBackups-neoforge-1.21-3.7.1.jar": "50a3699f05952035bbbd2b5f3e9e11fcc43bfc9d5fee8c104b4ed7b32ef496be",
@@ -145,8 +146,8 @@
     "mods/geckolib-neoforge-1.21.1-4.9.5.jar": "a2d5340c5977a5fbfc74df12f6b43f9ed8f13960310b38863b87836775e3a6ca",
     "mods/globalpacks-neoforge-1.21.1-21.0.6.jar": "598781933726c596ac95a4dc960861af0746d5713a12fb8a05d4b8cef45ec48d",
     "mods/gpumemleakfix-1.21-1.8.jar": "4bd0682e26b8d4ba78442ce8d969fc7fa3cac2c21fc600de34a54b2ff7814931",
-    "mods/hbns_early_loading_screen-1.0.4.jar": "7d78722cd7516a7bfba38eec701cc003910b95903c0976d6553c941edf145e62",
-    "mods/hbns_main_loading_gui-1.0.0.jar": "7b3f1a8f6c0227f3e9bc58172173ad9d1124d657f263a10699fb257c81cd29dc",
+    "mods/hbns_early_loading_screen-1.0.4.jar": "69714979f4737b51a01966d81a2aac90cb7133a3e5750203f667a13250422023",
+    "mods/hbns_main_loading_gui-1.0.0.jar": "560de25038eba4b00c136c33f4a915b3177dabb2b684b5e80d6756752974fa38",
     "mods/hearthandharvest-1.21.1-1.4.3.jar": "1215da4cd0d75e547e70f82c51a7fd5db026cc1fbe7bd318346921a36b918c31",
     "mods/imguimc-neoforge-1.2.5+mc1.21.1.jar": "cdd301a76a616bbed73c20e65cf8f4f81087fcddcbffbb51e461193ec4ac6e4a",
     "mods/immersive_melodies-neoforge-0.8.4+1.21.1.jar": "05f47b74be4ee5dc578c14b703f1775df4ed44042573c790b96c1e03a52ca29e",

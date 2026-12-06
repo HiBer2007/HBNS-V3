@@ -7,7 +7,7 @@
         "type": "image",
         "set": "hbns_v3:main",
         "intervalSeconds": 8,
-        "fadeSeconds": 1.2,
+        "fadeSeconds": 1.0,
         "darken": 0.35
       },
       "colors": {
